@@ -1,0 +1,113 @@
+{
+  "G1": {
+    "commit": "7b5b295803e97ae693a12546e3918d1ca59b0bab",
+    "sha256": {
+      "dist/index.html": "8089973aef4a35f83330fb76e88167e839f1612e14f8e27366b94b92a05457e5",
+      "src/lib.rs": "e79ffa15e16698aecfbcbb13f933c2aa833e71a25c67ecba20e12fc6a7034943",
+      "index.in": "1b04a7fca15b2452ad01cede0d8affb0ba838013ac544387a125c68f29911c26",
+      "Cargo.toml": "90f261f4f76745fbf7a054ebab348bb4d3af73b32a6e43005efeb4fccf143305",
+      "Cargo.lock": "c4c87b8b9adb3a127a4d09a49f627b9a6b376e97d6ff1e62b80a645b994a555e",
+      "build.py": "92df4c5d8fc6317eeece26d174304f5b424bafa55855eb34892db323a2f574b6",
+      "README.md": "e798a4210988ebc3f70e19ff92661f074dd8d04459a26640b6e5e5c4de108ffb",
+      "check.py": "ae224137ce1bc7a773c1bc5d63eb23f57773c3c8de323c70e30f72116a028d64"
+    },
+    "module": "modules/G1.wasm.b64"
+  },
+  "G2": {
+    "commit": "01cf5bfd45ec92bb90455710512e6f1cec8697c5",
+    "sha256": {
+      ".gitignore": "306fd52e74fca6746e12acc750f232de15e71da917756a1270d74c91f5eb7368",
+      "Cargo.lock": "c4c87b8b9adb3a127a4d09a49f627b9a6b376e97d6ff1e62b80a645b994a555e",
+      "Cargo.toml": "90f261f4f76745fbf7a054ebab348bb4d3af73b32a6e43005efeb4fccf143305",
+      "build.py": "736748eac19475affd9b833f10f970efad87a7a0f5b41e3bcd82ad18aee3daad",
+      "dist/index.html": "fb47c68a2c7ff13e82957ebb556bcd27edd945689a216e1602a3e1eb48cba23c",
+      "index.in": "0dca9ac4027a1a28b30d06a683e14a68d55107c500aebf1e3c71bfbdf657796d",
+      "lesson.js": "8c3ad3b5ca92577b6d66ea79042b194f02edcf269a4f02dd5621bb13194b6c84",
+      "src/lib.rs": "d3dcec8f1b055fa53a8dcc69de62529e432bf9671a842358767f7bc40259d82b"
+    },
+    "module": "modules/G2.wasm.b64"
+  },
+  "G3": {
+    "commit": "a5d08d4b987a0fcd797ee04a60a85c4c6fa9c318",
+    "sha256": {
+      ".gitignore": "306fd52e74fca6746e12acc750f232de15e71da917756a1270d74c91f5eb7368",
+      "Cargo.lock": "c4c87b8b9adb3a127a4d09a49f627b9a6b376e97d6ff1e62b80a645b994a555e",
+      "Cargo.toml": "90f261f4f76745fbf7a054ebab348bb4d3af73b32a6e43005efeb4fccf143305",
+      "build.py": "277cf6c930a55eb1345355644eee8df4cfff790d3e159a2e6503456314507901",
+      "deep.js": "8c3ad3b5ca92577b6d66ea79042b194f02edcf269a4f02dd5621bb13194b6c84",
+      "dist/index.html": "c924985d554f5c49985e21f0b3a4cdd8276316879f0dd88c3d131afe66d0115d",
+      "index.in": "792e6adb30880c65b505575bc96230b282f403d869a738c54631f238b3d51c22",
+      "lesson.js": "717aa3206d50e19f081037af26f1e4464bb296b15be3a0ed5551bb4c14b4d416",
+      "src/lib.rs": "0ee61d0960179cfbca15d148d53c7139600c1df3f4924ddb591ebaaa0cd8a481"
+    },
+    "module": "modules/G3.wasm.b64"
+  },
+  "G4": {
+    "commit": "a501318a4f72fed59935458448831e56eb45da47",
+    "sha256": {
+      ".gitignore": "306fd52e74fca6746e12acc750f232de15e71da917756a1270d74c91f5eb7368",
+      "Cargo.lock": "c4c87b8b9adb3a127a4d09a49f627b9a6b376e97d6ff1e62b80a645b994a555e",
+      "Cargo.toml": "90f261f4f76745fbf7a054ebab348bb4d3af73b32a6e43005efeb4fccf143305",
+      "build.py": "b9d630f3442ce450a3645d1b4efaa69cad1a4c46bf970e1f2c32cbe2f40a3c34",
+      "deep.js": "8c3ad3b5ca92577b6d66ea79042b194f02edcf269a4f02dd5621bb13194b6c84",
+      "dist/index.html": "efc22ede1794a576e2e3433f48c29f148753570e9ca7eb972be551bf9685dbd6",
+      "index.in": "6848b095f7c5d0b5b375999fcf17a3ffbac53a1fed6ac79c8fa1dd6a78fa411c",
+      "lesson.js": "717aa3206d50e19f081037af26f1e4464bb296b15be3a0ed5551bb4c14b4d416",
+      "src/lib.rs": "0ee61d0960179cfbca15d148d53c7139600c1df3f4924ddb591ebaaa0cd8a481",
+      "world.js": "f56666dfc24bc128172fe2a4485e1a8272545c8e2c32833b797c5bc03920eb0d"
+    },
+    "module": "modules/G3.wasm.b64"
+  },
+  "G5": {
+    "commit": "37619ccaaf8eb67a68d3f49f34bde0302e408af0",
+    "sha256": {
+      ".gitignore": "306fd52e74fca6746e12acc750f232de15e71da917756a1270d74c91f5eb7368",
+      "Cargo.lock": "c4c87b8b9adb3a127a4d09a49f627b9a6b376e97d6ff1e62b80a645b994a555e",
+      "Cargo.toml": "90f261f4f76745fbf7a054ebab348bb4d3af73b32a6e43005efeb4fccf143305",
+      "build.py": "107936ffd69ac9ea876a3513d176d7b804ea6db11d6e38fad95c14a29102df35",
+      "continuity.js": "4d216cc89586d1b85523da5e13c8eb39c95d6f2357d6b4564c97993b55be2b18",
+      "deep.js": "4b722efe9559c5d641830ef72823634c94684bad68838c4523099edb0a17024e",
+      "dist/index.html": "84b3a7f15dfd6229cd4a1abfbacf7444118974d520583f27321c0086dc20affb",
+      "index.in": "724fabc4d87023f3d6d3a3dc84f12eeae576a44e138c4c45ba8abeb4eedd7e5d",
+      "lesson.js": "a1678f327f3f9acae0ead4b30087a01673012ce2bfebfdb84331a0e277ca7a97",
+      "src/lib.rs": "0ee61d0960179cfbca15d148d53c7139600c1df3f4924ddb591ebaaa0cd8a481",
+      "world.js": "a939e5d1807e70943c83137acbbecd14ee9265eaf156ffdc9cb1a5dae4f81f8e"
+    },
+    "module": "modules/G3.wasm.b64"
+  },
+  "G6": {
+    "commit": "6c3954d800be83bf3df682bd6a24583ae66f2134",
+    "sha256": {
+      ".gitignore": "306fd52e74fca6746e12acc750f232de15e71da917756a1270d74c91f5eb7368",
+      "Cargo.lock": "c4c87b8b9adb3a127a4d09a49f627b9a6b376e97d6ff1e62b80a645b994a555e",
+      "Cargo.toml": "90f261f4f76745fbf7a054ebab348bb4d3af73b32a6e43005efeb4fccf143305",
+      "build.py": "107936ffd69ac9ea876a3513d176d7b804ea6db11d6e38fad95c14a29102df35",
+      "continuity.js": "1f4bb98a06de1fda6954fdd479bab892b1b45b006273332dd5788255c3b5cae6",
+      "deep.js": "4b722efe9559c5d641830ef72823634c94684bad68838c4523099edb0a17024e",
+      "dist/index.html": "780bcceb60ccb80090365de7d3ce0daa8c5449b027d097e586993f4ee43966d1",
+      "index.in": "c218741897e40e70fc0768b30f37000cab752f067dba5898d6dec8531fe1a886",
+      "lesson.js": "a1678f327f3f9acae0ead4b30087a01673012ce2bfebfdb84331a0e277ca7a97",
+      "src/lib.rs": "0ee61d0960179cfbca15d148d53c7139600c1df3f4924ddb591ebaaa0cd8a481",
+      "world.js": "a5f406ecf8add1cc72958860cd4674fa97f0ccf917e859164696a7732c6bf2ac"
+    },
+    "module": "modules/G3.wasm.b64"
+  },
+  "A1": {
+    "commit": "a28751db4d22ea0bdb029426e516cbfa51612715",
+    "sha256": {
+      "dist/index.html": "e59024ccb2f9f1d12c9ce8b85570d67a04ee95d9b7d82a5c71179f58a8b959f0",
+      "dist/street.js": "1689626b67177524692554fb28aba09c3d86674b72141082708366f46f8117c2"
+    }
+  },
+  "A2": {
+    "commit": "55144ea9e96a7e2babf6a987d388f9a8163c61fc",
+    "sha256": {
+      "dist/grove.wasm": "0206bb515da0e1819b00c71bbd106aa6cd2553a85dd1426e5998d39c8c5c046d",
+      "dist/index.html": "f4deef04612f64887d4f8d024a4534ebaec4712653b95d59d449b550cd369404",
+      "dist/street.js": "1f8ae1f6766bd2227a1552bb8434314dbd3baf0187b02f7bd7f8353083e6443a",
+      "engine/Cargo.toml": "90f261f4f76745fbf7a054ebab348bb4d3af73b32a6e43005efeb4fccf143305",
+      "engine/src/lib.rs": "0ee61d0960179cfbca15d148d53c7139600c1df3f4924ddb591ebaaa0cd8a481"
+    },
+    "module": "modules/G3.wasm.b64"
+  }
+}
