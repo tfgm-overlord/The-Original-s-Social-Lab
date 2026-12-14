@@ -1,0 +1,120 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Signal Grove • NEIL</title>
+<style>
+*{box-sizing:border-box}body{background:#101d29;color:#fff3d4;margin:0;font:16px/1.45 system-ui}main{max-width:1050px;padding:0 18px;margin:auto}header,footer,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{padding:20px 0}strong,h1,h2,button,label,small,.tag{font-family:monospace;font-weight:bold}strong{font-size:clamp(18px,3vw,26px);letter-spacing:-1px}small,label{color:#88dfc1;letter-spacing:1px;text-transform:uppercase}button,input,select{font-size:15px;color:inherit;border:2px solid #486171;background:#243a49;padding:10px 14px;border-radius:7px;max-width:100%}button{box-shadow:0 3px #08151e;cursor:pointer}button:hover,button:focus-visible{border-color:#ffe19a}button:active{transform:translateY(2px)}.go{color:#192732;background:#ffcd65;border-color:#ffdf90;box-shadow:0 4px #aa5d37}.grow{flex:1}.map{position:relative;border:4px solid #597781;border-radius:12px;overflow:hidden;box-shadow:0 6px #07151f}canvas{width:100%;display:block;image-rendering:pixelated;cursor:pointer}.tag{position:absolute;transform:translate(-50%,-100%);background:#142733ed;border:2px solid #fff2cd;color:#fff3d4;padding:4px 9px;font-size:clamp(10px,1.4vw,15px);white-space:nowrap;border-radius:5px}.tag:after{content:'';position:absolute;left:46%;bottom:-7px;border:5px solid transparent;border-top-color:#fff2cd;border-bottom:0}.active{background:#ffce61;color:#172938}
+footer,dialog{background:#192f3f;border:2px solid #476373;border-radius:12px;padding:18px;margin:16px 0}footer p{margin:4px 0}dialog{margin:auto;width:min(550px,96%);color:inherit;max-height:94dvh;box-shadow:0 8px #0b1824}dialog::backdrop{background:#061423ab}h2{margin:0;font-size:22px}h1{font-size:27px;margin:10px 0}p{margin:12px 0}.muted{color:#aec7ca;font:14px/1.55 monospace}#note{color:#ffcb7c}input,select{width:100%;margin:5px 0 13px}input[type=range]{accent-color:#ffcd65}.panel{background:#102330;padding:12px;border-radius:8px;margin:12px 0}.list{display:grid;gap:10px}.list button{text-align:left;overflow-wrap:anywhere}#plot{width:112px;cursor:default} .coin{color:#ffcf64}#face{width:64px;cursor:default}.crest{width:30px} @media(max-width:620px){main{padding:0 8px}header{padding:12px 0;gap:6px}header button{font-size:12px;padding:8px}.tag{padding:2px 4px;border-width:1px}footer{padding:12px}footer button{width:100%}#face{width:48px}.crest{width:22px}.wide{display:none}body{font-size:15px}.map{border-width:2px}}
+progress{accent-color:#88dfc1;height:10px;flex:1}.bar{display:grid;grid-template-columns:72px 1fr 58px;gap:8px;align-items:center;font:14px monospace;margin:10px 0}meter{width:100%;height:20px}button:disabled{opacity:.5}#school{color:#ffda83}#story select{width:auto;margin:5px}#quiz button{font-family:system-ui;font-weight:500}#quiz .coin{font-size:15px}#advance{flex:1}dialog{overscroll-behavior:contain}button{touch-action:manipulation}input,select{font-size:16px}@media(max-width:480px){header .crest,.wide{display:none}header strong{font-size:16px}header button{padding:9px 6px}header{gap:4px}}
+textarea{width:100%;font:17px/1.55 system-ui;border:2px solid #567184;border-radius:10px;background:#102330;color:#fff7d1;padding:10px;margin:5px 0 10px}.bubble{white-space:pre-line;background:#102330;padding:14px;margin:14px 0;border-radius:12px;font-size:19px;line-height:1.65;color:#ffdf90}#pip{width:58px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}dialog{overflow-wrap:anywhere}dialog button{min-height:44px;font:600 16px system-ui}summary{cursor:pointer;padding:8px 0}#bag button.grow{font-size:15px}#slots{color:#9bf4d2}
+</style>
+<main><header><svg class=crest viewBox="0 0 16 16" fill="#84ebbb"><path d="M1 2h5v2h2v4H4V6H1zM9 5V3h2V1h5v4h-2v2H9z"/><path fill="#ffca61" d="M6 9h5v2h2v3h-2v2H6v-2H4v-3h2z"/></svg><strong class=grow>Signal Grove</strong><button id=school>Learn</button><button id=chip>Device</button><button id=book>Roster · 0</button></header>
+<div class=map id=map><canvas width=384 height=216 id=world></canvas></div>
+<footer><canvas id=face width=24 height=24></canvas><div class=grow><small id=who></small><p id=say></p></div><button class=go id=next></button></footer>
+<div class="row muted"><span class=grow>Tap a landmark to travel <span class=wide> · Arrow keys to walk · Enter to interact</span></span><span id=badges class=coin></span></div><p id=note></p></main>
+<dialog id=dlg><div class=row><h2 class=grow id=title></h2><button onclick="dlg.close()" aria-label=Close>×</button></div><div id=body></div></dialog>
+<script>
+const $=id=>document.getElementById(id),ctx=$('world').getContext('2d'),dlg=$('dlg'),B=$('body');
+let c=ctx,seed=75;function rand(n){seed=seed*16807%2147483647;return Math.floor(seed/2147483647*n)}
+function r(x,y,w,h,k){c.fillStyle=k;c.fillRect(Math.round(x),Math.round(y),w,h)}
+function oval(x,y,w,h,k){for(let j=-h;j<=h;j++){let a=Math.round(w*Math.sqrt(1-j*j/(h*h)));r(x-a,y+j,a*2+1,1,k)}}
+const ink='#243448',dark='#205054',leaf='#36835a',mint='#91cb57',gold='#ffd26b',cream='#fff5ce',red='#d55244';
+function sprite(x,y,rows,pal){rows.forEach((s,j)=>[...s].forEach((a,i)=>{if(pal[a])r(x+i,y+j,1,1,pal[a])}))}
+function hero(x,y){oval(x,y,7,2,'#796d50');sprite(x-7,y-18,[
+'....kkkkkk....','...kggggggk...','..kggggggggk..','..kggwwggggk..','.kgoooooooook.','.kkkkkkkkkkkk.','..kbbfffffbk..','..kbfkfffkfk..','..kbfkfffkfk..','...kffffffk...','..kkrrrrrrkk..','.kokwwrrwwkok.','.kokttwwttkok.','.kfkttttttkfk.','..kkbbbbbbkk..','...kbbkkbbk...','...kwwkkwwk...','...kkk..kkk...'],{k:ink,b:'#543b40',g:gold,o:'#e28137',f:'#ffc893',r:red,t:'#408b9a',w:cream})}
+function spirit(x,y,t){const a=['#a5eb88','#fa9fcd','#96dafa'][t],b=['#319e79','#ae599d','#5375c9'][t];sprite(x-8,y-15,[
+['.......kk..kk...','..kk...kakkak...','..kak..kaakk....','...kakkakk......','....kaakkkk.....','...kkkkkkkkk....'][t*2],
+['....kkakk.......','...kaaaaaaak....','...kgggggggk....'][t],
+'....kkkkkkkk....','..kkaaaaaaaakk..','.kaawwaaaaaaaak.','.kawaaaaaaaaaak.','kaaaaaaaaaaaaaak','kaakk aaaa akkaak'.replaceAll(' ',''),'kaakk aaaakkaaak'.replaceAll(' ',''),'kabbaawwwwaabbak','.kaaawwwwwwaaak.','.kbbaawwwwaabbk.','..kbbbbbbbbbbk..','...kkkkkkkkkk...','...kaaakk aaak...'.replace(' ',''),'....kkk..kkk....'],{k:ink,a,b,w:cream,g:gold})}
+function tree(x,y){oval(x,y,13,4,'#529759');r(x-3,y-12,7,13,ink);r(x-2,y-7,3,7,'#985843');for(let i=0;i<3;i++){let Y=y-12-i*7,w=14-i*3;oval(x,Y,w,9,dark);oval(x,Y-2,w-1,8,leaf);oval(x-2,Y-5,w-4,5,'#56ad54');r(x-5,Y-8,5,2,mint);r(x+2,Y-6,3,2,mint);r(x+5,Y,3,2,dark)}}
+function house(x,y,t){let roof=[red,'#388ea4','#9464ae'][t],trim=['#ff8852','#6fe1d4','#e994c4'][t];
+oval(x,y,30,5,'#639d51');r(x-24,y-29,49,30,ink);r(x-22,y-27,45,25,'#ffdf9d');r(x-22,y-24,45,6,'#d69969');
+for(let i of [-20,11]){r(x+i,y-16,10,11,ink);r(x+i+1,y-15,8,8,'#6092a4');r(x+i+1,y-15,8,2,cream);r(x+i+4,y-14,1,8,cream);r(x+i-1,y-6,12,2,'#a06048')}
+r(x-6,y-16,13,17,ink);r(x-4,y-14,9,14,'#854742');r(x+2,y-8,2,2,gold);r(x-9,y,19,3,'#ac6951');r(x-10,y+3,21,2,cream)
+r(x+12,y-47,9,20,ink);r(x+14,y-45,5,12,'#ad6b57');r(x+11,y-48,11,3,cream)
+for(let j=0;j<5;j++){let w=16+j*3;r(x-w-2,y-45+j*5,w*2+5,8,ink);r(x-w,y-44+j*5,w*2+1,5,roof);r(x-w,y-44+j*5,w*2+1,1,trim);for(let i=-w+3;i<w;i+=8)r(x+i,y-43+j*5,1,3,trim)}
+oval(x,y-27,8,8,ink);oval(x,y-27,6,6,cream);r(x-4,y-28,9,3,roof);r(x-1,y-31,3,9,roof)}
+function river(y){return 244+Math.round(10*Math.cos(y/21))}
+function scenery(){
+r(0,0,384,216,'#94cf68')
+for(let i=0;i<280;i++)oval(rand(384),rand(216),rand(14)+3,rand(6)+1,['#a6d86c','#80c563'][rand(2)])
+for(let i=0;i<1650;i++){let x=rand(384),y=rand(216);r(x,y,2,1,'#66b65e');r(x+2,y-1,1,1,'#66b65e')}
+for(let [x,y,w,h] of [[48,112,285,19],[64,76,19,45],[141,116,19,62],[304,75,19,50],[306,120,16,49]]){
+r(x-2,y-2,w+4,h+4,'#cfab64');r(x,y,w,h,'#f1cf83');for(let i=0;i<w*h/36;i++)r(x+rand(w),y+rand(h),3,1,'#dbb46f')}
+for(let y=0;y<216;y++){let x=river(y);for(let [w,k] of [[23,'#598d55'],[20,'#9c6846'],[18,'#f3cd8c'],[16,'#80e2ca'],[14,'#43bccc'],[11,'#389dc0']])r(x-w,y,w*2,1,k);if(rand(4)==1)r(x-11+rand(19),y,rand(5)+2,1,'#88e5da')}
+for(let i=0;i<14;i++){let x=219+i*5;r(x,109,5,25,'#784744');r(x,110,4,22,'#dc9357');r(x,111,1,21,'#ffce7a')}
+for(let y of [109,133]){r(218,y-3,70,4,ink);r(218,y-3,70,2,'#f9b960');for(let x of [217,249,282]){r(x,y-7,6,10,ink);r(x+1,y-6,4,7,'#af6449');r(x+1,y-6,4,2,gold)}}
+for(let i=0;i<70;i++){let x=rand(384),y=rand(216);if(Math.abs(x-151)<10||Math.abs(x-river(y))<26||y>103&&y<139||[74,181,313].some(a=>Math.abs(x-a)<19))continue;for(let j=0;j<4;j++){let X=x+rand(11),Y=y+rand(8);r(X,Y,2,4,leaf);r(X-1,Y,4,2,[cream,gold,'#ff8678'][rand(3)]);r(X,Y-1,2,2,cream)}}
+for(let y of [5,21,37,52])for(let x=0;x<405;x+=23)if(Math.abs(x-river(y))>20&&(y<35||x>105&&x<211))tree(x+rand(9),y+rand(7))
+for(let y=62;y<214;y+=19){tree(rand(12),y);tree(374+rand(12),y)}
+for(let [x,y] of [[32,76],[115,78],[137,82],[202,68],[163,74],[348,82],[286,83],[43,171],[68,182],[98,174],[127,192],[349,188],[211,199]])tree(x,y)
+house(74,85,0);house(181,169,1);house(313,85,2)
+for(let x of [42,105,133,162,192,291,333]){let y=x<120?96:185;r(x,y-6,21,3,'#764c3f');for(let j=0;j<3;j++){r(x+j*8,y-10,5,11,'#905940');r(x+j*8,y-10,4,8,'#f5bd74');r(x+j*8,y-10,4,2,cream)}}
+for(let x=0;x<400;x+=21)if(Math.abs(x-river(215))>18)tree(x,220+rand(9))
+}
+scenery();let bg=ctx.getImageData(0,0,384,216);
+const places=['Seed Lab','Moss Mill','Echo Lodge','Tide Pool'],spots=[[74,92],[151,173],[313,92],[313,169]],names=['Pip','Miri','Oru'],tasks=['Sum','Same sign','Inner circle'],hints=['A light comes on when X + Y is positive. A straight line can separate the two regions.','The beacon lights when X and Y have the same sign. Which operation turns two negatives into a positive?','The pool glows inside a circle of radius 0.8. Try the squared distance from the centre.'];
+let models=[],active=-1,device='',core,x=118,y=122,route=[],dest=-1,station=0,keys={},tags=[],saveKey='signal-grove-v1';
+function warn(s){$('note').textContent=s}
+function save(){try{localStorage.setItem(saveKey,JSON.stringify({models,active}));warn('')}catch{warn('Storage unavailable or full. Export your roster before closing.')}}
+function load(m){core.create(m.seed,m.task,m.graph);m.w.forEach((v,i)=>core.restore(i,v))}
+function capture(m){m.w=Array.from({length:5},(_,i)=>core.weight(i));m.hits=core.score()}
+function earned(t){return models.some(m=>m.task===t&&m.won)}
+function goal(){return !device?0:[0,1,2].findIndex(t=>!earned(t))+1}
+function hud(){
+let g=goal(),n=[0,1,2].filter(earned).length;
+$('who').textContent=!device?'Ira • Field engineer':n===3?'Grove restored':'Trial 0'+g+' / 03';
+$('say').textContent=!device?'The valley has gone quiet. Let’s test your machine at Seed Lab.':n===3?'All three beacons are lit. Try a new graph or train another companion.':'Help '+names[g-1]+' light the beacon at '+places[g]+'.';
+$('next').textContent=!device?'Visit Seed Lab →':n===3?'New model +':'Visit '+places[g]+' →';
+$('next').onclick=()=>travel(g);$('badges').textContent='◆  '+n+' / 3 beacons';$('book').textContent='Roster · '+models.length;
+tags.forEach((e,i)=>{e.classList.toggle('active',g===i);e.textContent=(i&&earned(i-1)?'✓ ':'')+places[i]});
+if(!unlocked){$('who').textContent='Seed School • '+(page+1)+' / 8';$('say').textContent='Can you predict the missing word in Pip’s notebook?';$('next').textContent=page?'Resume lesson →':'Start lesson →';$('next').onclick=enter}
+c=$('face').getContext('2d');c.clearRect(0,0,24,24);if(pal())spirit(12,20,0);else if(!device)hero(12,21);else spirit(12,20,Math.max(0,g-1));c=ctx;home()
+}
+spots.forEach(([a,b],i)=>{let e=document.createElement('button');e.className='tag';e.style.left=(i===1?181:a)/3.84+'%';e.style.top=(b-(i===3?20:57))/2.16+'%';e.onclick=()=>travel(i);$('map').append(e);tags.push(e)})
+function travel(i){if(!core)return;document.activeElement.blur();dest=i;let [a,b]=spots[i];route=[[x,122],[a,122],[a,b]]}
+$('world').onclick=e=>{let z=e.target.getBoundingClientRect(),a=(e.clientX-z.left)*384/z.width,b=(e.clientY-z.top)*216/z.height;let i=spots.findIndex(([u,v])=>Math.abs(a-u)<36&&b>v-57&&b<v+15);if(i>=0)travel(i);else{route=[[x,122],[Math.max(48,Math.min(333,a)),122]];dest=-1}}
+onkeydown=e=>{if(dlg.open||!core)return;if(e.key.startsWith('Arrow')){e.preventDefault();keys[e.key]=1;route=[];dest=-1}
+if(e.key==='Enter'&&document.activeElement.tagName!=='BUTTON'){let i=spots.findIndex(([a,b])=>Math.hypot(a-x,b-y)<19);if(i>=0)visit(i);else travel(goal())}}
+onkeyup=e=>delete keys[e.key];onblur=()=>keys={};
+let last=0;function draw(t){
+requestAnimationFrame(draw);if(t-last<24)return;last=t;
+if(!dlg.open){
+if(route.length){let [a,b]=route[0];x+=Math.sign(a-x)*Math.min(5,Math.abs(a-x));y+=Math.sign(b-y)*Math.min(5,Math.abs(b-y));if(a===x&&b===y)route.shift();if(!route.length&&dest>=0)visit(dest)}
+else{let u=x+3*((keys.ArrowRight||0)-(keys.ArrowLeft||0)),v=y+3*((keys.ArrowDown||0)-(keys.ArrowUp||0));if((u>=45&&u<=335&&v>=115&&v<=130)||spots.some(([a,b])=>Math.abs(a-u)<10&&v>=Math.min(b,122)&&v<=Math.max(b,122))) {x=u;y=v}}
+}
+ctx.putImageData(bg,0,0);
+for(let i=0;i<3;i++){let [a,b]=spots[i+1];a+=[30,22,0][i];oval(a,b,7,2,'#619553');spirit(a,b+Math.sin(t/240+i)*2,i);if(earned(i))oval(a,b-22,3,3,gold)}
+for(let i=0;i<20;i++){let yy=(i*37+Math.floor(t/80))%216;if(yy<100||yy>139)r(river(yy)+Math.sin(i)*10,yy,4,1,cream)}
+if(pal())spirit(x-16,y+Math.sin(t/230)*2,0);else if(active>=0)spirit(x-16,y+Math.sin(t/230)*2,models[active].task);
+hero(x,y+(route.length?Math.round(Math.sin(t/48)):0))}
+requestAnimationFrame(draw)
+function show(title,s){route=[];keys={};$('title').textContent=title;B.innerHTML=s;if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
+function visit(i){if(!pal())return start(chapter);if(!i)return play();skills(i-1)}
+function oldVisit(i){route=[];if(!unlocked)return enter();station=i;if(!device||!i)lab();else trial(i-1)}
+function lab(){if(!unlocked)return enter();show('Seed Lab',device?'<p class=panel>'+device+'</p><p>X and Y are two numbers. Your companion tries to predict whether a beacon lights. Choose a rule to study. Each new companion starts with independent weights.</p><div class=list>'+tasks.map((a,i)=>'<button onclick="make('+i+')">'+names[i]+' · '+a+' →</button>').join('')+'</div><p><button onclick="scan()">Retest device</button></p>':'<p>Ira here. We’ll run a small Rust inference test on this device. It sets how many passes through your examples happen each turn. Each pass is called an epoch.</p><p class=muted>CPU via WebAssembly · Runs locally · No uploads</p><button class=go onclick="scan()">Test this machine</button>')}
+let epochs=16;
+function scan(){core.create(11,0,3);core.bench(20000);let n=0,s=performance.now(),dt;do{core.bench(50000);n+=50000;dt=performance.now()-s}while(dt<80&&n<50000000);
+let speed=n/Math.max(1,dt);epochs=speed>10000?16:speed>2000?8:4;
+device=(navigator.hardwareConcurrency||'?')+' logical threads reported<br>'+(navigator.deviceMemory?'Approx. '+navigator.deviceMemory+' GB browser memory estimate<br>':'')+Math.round(speed).toLocaleString()+' forward passes/ms<br>'+epochs+' epochs per training turn';
+hud();show('Device ready','<div class=panel>'+device+'</div><p class=muted>Single-thread test with both features and generated inputs. Results vary with system load.</p><button class=go onclick="trial(Math.max(0,goal()-1))">Continue journey →</button> <button onclick="lab()">Create here</button>')}
+$('chip').onclick=()=>{if(core)lab()};
+function trial(i){show(places[i+1],'<small>'+names[i]+' • '+tasks[i]+'</small><p>'+hints[i]+'</p><p>Reach 90% on 512 unseen samples to light this beacon.</p><button class=go onclick="make('+i+')">Create companion +</button><p></p><div class=list id=choices></div>');list(i)}
+function list(t){models.forEach((m,i)=>{if(t!==undefined&&m.task!==t)return;let e=document.createElement('button');e.textContent=(m.won?'◆ ':'')+m.name+' · '+tasks[m.task]+' · '+m.rounds+' epochs';e.onclick=()=>work(i);$('choices').prepend(e)})}
+function make(t){if(!unlocked)return enter();show('New companion','<p>'+hints[t]+'</p><label>Nickname<input id=nick maxlength=32></label><p>A graph lists the calculations your model can use. Basic uses the two inputs. Product adds their multiplication. Radius adds their squared distance from zero. A sigmoid turns the combined score into a probability.</p><label>Computation graph<select id=graph><option>Basic · X, Y</option><option>Product · X, Y, XY</option><option>Radius · X, Y, X² + Y²</option><option>Both · all features</option></select></label><div class=panel id=flow></div><button class=go id=create>Create in Rust</button>');$('nick').value=names[t]+' '+(models.length+1);
+let g=$('graph');g.onchange=()=>$('flow').textContent=['X, Y','X, Y, XY','X, Y, X² + Y²','X, Y, XY, X² + Y²'][g.selectedIndex]+' → weighted sum + bias → sigmoid';g.onchange();
+$('create').onclick=()=>{let m={name:$('nick').value.trim()||names[t],task:t,seed:crypto.getRandomValues(new Uint32Array(1))[0],graph:g.selectedIndex,rounds:0,won:false};core.create(m.seed,t,m.graph);capture(m);models.push(m);work(models.length-1)}}
+function work(i,msg=''){active=i;let m=models[i];load(m);save();hud();show(m.name,'<small>'+tasks[m.task]+' • '+['Basic','Product','Radius','Both'][m.graph]+' graph</small><div class="row panel"><canvas width=64 height=64 id=plot></canvas><div class=grow><b id=result></b><div class=muted>'+m.rounds+' epochs · 256 training samples<br>Mint = on · Purple = off<br>X → &nbsp; Y ↑</div></div></div><div class=row><button class=go id=train>Train +'+epochs+'</button><button id=test>Test beacon</button><button onclick="make('+m.task+')">New graph</button></div><p class=coin id=msg></p><div class=muted>'+hints[m.task]+'</div><details><summary>Run inference & inspect weights</summary><p id=predict></p><label>X<input type=range min=-100 max=100 value=50 id=xx></label><label>Y<input type=range min=-100 max=100 value=-25 id=yy></label><div class=muted id=weights></div></details>');
+$('msg').textContent=msg;
+function refresh(){let p=$('plot').getContext('2d');for(let j=0;j<64;j++)for(let k=0;k<64;k++){let v=core.infer(k/31.5-1,1-j/31.5);p.fillStyle='rgb('+Math.round(113-23*v)+','+Math.round(79+150*v)+',174)';p.fillRect(k,j,1,1)}$('result').textContent=(m.hits*100/512).toFixed(1)+'% validation';$('weights').textContent=['Bias','X','Y','XY','X²+Y²'].map((a,j)=>j<3||(m.graph&(1<<(j-3)))?a+' '+m.w[j].toFixed(3):'').filter(Boolean).join(' • ');predict()}
+function predict(){let a=$('xx').value/100,b=$('yy').value/100;$('predict').textContent='('+a+', '+b+') → '+(100*core.infer(a,b)).toFixed(2)+'% on'}
+$('xx').oninput=$('yy').oninput=predict;refresh();
+$('train').onclick=()=>{let s=performance.now();core.train(epochs);let time=performance.now()-s;m.rounds+=epochs;capture(m);work(i,'Trained locally in '+time.toFixed(2)+' ms. '+(m.hits>=461?'Test the beacon!':'Check the graph and try again.'))};
+$('test').onclick=()=>{let h=core.score();if(!m.rounds||h<461){$('msg').textContent=h+'/512 correct. You need 461. '+(!m.rounds?'Train first.':'Try a new graph using the clue below.');return}
+m.won=true;save();hud();show('◆ Beacon lit','<p id=victory></p><p>'+([0,1,2].every(earned)?'All three signals are back. The valley is yours to explore.':'Your companion now travels with you.')+'</p><button class=go onclick="dlg.close()">Return to grove</button>');$('victory').textContent=m.name+' solved '+h+' of 512 cases at '+places[m.task+1]+'.'}}
+$('book').onclick=()=>{if(!core)return;show('Companion roster','<div class=row><button class=go onclick="lab()">New +</button><button id=out>Export all</button><button onclick="$(\'file\').click()">Import</button><input type=file hidden id=file accept=".json"></div><p class=muted>Saved in this browser when available. Export before moving the game or clearing data. Imports add copies.</p><p id=status></p><div class=list id=choices></div>');list();
+$('out').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(models)],{type:'application/json'}));a.download='grove-models.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)};
+$('file').onchange=async e=>{try{const entries=validate(JSON.parse(await e.target.files[0].text()));models=models.concat(entries);save();hud();oldRoster()}catch{$('status').textContent='Invalid roster. No copies added.'}}}
+function validate(rows){return rows.map(m=>{if(typeof m.name!=='string'||m.name.length>32||![0,1,2].includes(m.task)||![0,1,2,3].includes(m.graph)||!Number.isSafeInteger(m.seed)||!Number.isSafeInteger(m.rounds)||m.rounds<0||!Array.isArray(m.w)||m.w.length!==5||!m.w.every(v=>Number.isFinite(v)&&Math.abs(v)<1e6))throw Error();load(m);capture(m);m.won=!!(m.won&&m.rounds&&m.hits>=461);return m})}
+/*LESSON*/
+const oldRoster=$('book').onclick;
+$('book').onclick=roster;$('school').onclick=()=>skills();$('chip').onclick=more;
+hud();WebAssembly.instantiate(Uint8Array.from(atob('WASM_DATA'),a=>a.charCodeAt(0))).then(({instance})=>{core=instance.exports;try{let s=JSON.parse(localStorage.getItem(saveKey));if(s){models=validate(s.models);active=Number.isInteger(s.active)&&models[s.active]?s.active:-1}}catch{warn('Could not read browser storage. Use roster export.')}hud()}).catch(()=>warn('Rust could not start. Open the file in a browser with WebAssembly enabled.'))
+</script></html>

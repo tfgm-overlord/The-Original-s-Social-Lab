@@ -1,0 +1,7 @@
+/restored/
+**/target/
+*.save
+*.mp3
+*.ogg
+__pycache__/
+roster.json
