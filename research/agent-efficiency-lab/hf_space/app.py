@@ -89,10 +89,49 @@ def roles_text(data):
     lines.append("\nFour-role pilot: "+", ".join(data["registry"]["pilot"]["active_role_ids"])+"; shared model planned, not deployed.")
     return "\n".join(lines)
 
+def run_gpu_probe():
+    """Small genuine GPU matmul; no model weights, no fallback, no private input."""
+    try:
+        import torch
+        from time import perf_counter
+        if not torch.cuda.is_available():
+            return {"status":"HOLD", "reason":"CUDA unavailable in allocated runtime", "inference_performed":False}
+        device=torch.device("cuda:0")
+        gpu=torch.cuda.get_device_properties(device)
+        n=512
+        x=(torch.arange(n*n, dtype=torch.int32).reshape(n,n)%7-3).float()
+        y=(torch.arange(n*n, dtype=torch.int32).reshape(n,n)%5-2).float().T.contiguous()
+        reference=x@y
+        a=x.to(device); b=y.to(device)
+        if a.device.type!="cuda" or b.device.type!="cuda":
+            return {"status":"HOLD","reason":"device placement not CUDA","inference_performed":False}
+        with torch.inference_mode():
+            result=a@b
+            torch.cuda.synchronize(device)
+            start=perf_counter()
+            for _ in range(5): result=a@b
+            torch.cuda.synchronize(device)
+            elapsed=(perf_counter()-start)*1000/5
+            verified=torch.equal(result.cpu(), reference)
+        return {"status":"PASS" if verified else "FAIL","device":str(result.device),
+                "gpu":gpu.name,"visible_vram_MiB":round(gpu.total_memory/2**20,2),
+                "cuda_capability":list(torch.cuda.get_device_capability(device)),
+                "bf16_supported":bool(torch.cuda.is_bf16_supported()),
+                "matrix": [n,n],"dtype":"float32","warm_iterations":5,
+                "mean_matmul_ms":round(elapsed,4),"cpu_reference_exact_match":verified,
+                "inference_performed":False,
+                "limitation":"Microbenchmark only; excludes allocation queue and model inference."}
+    except Exception as e:
+        return {"status":"HOLD","reason":type(e).__name__,"inference_performed":False}
+
 def make_app(data):
     import gradio as gr
+    import spaces
+    @spaces.GPU(duration=15)
+    def gpu_probe():
+        return run_gpu_probe()
     with gr.Blocks(title="TOSL Agent Efficiency Lab") as demo:
-        gr.Markdown("# TOSL Agent Efficiency Lab\n**When does collaboration justify its compute?**\n\nA public, reproducible CPU demonstration. 220 synthetic tasks · 64 inactive role contracts · 20 regression tests in the canonical branch. No model calls, no GPU use, no grant awarded.\n\n[Canonical code and benchmark evidence](https://github.com/tfgm-overlord/The-Original-s-Social-Lab/pull/11)")
+        gr.Markdown("# TOSL Agent Efficiency Lab\n**When does collaboration justify its compute?**\n\nA public, reproducible CPU demonstration. 220 synthetic tasks · 64 inactive role contracts · 20 regression tests in the canonical branch. No model calls, no grant awarded. Optional GPU preflight runs only on request.\n\n[Canonical code and benchmark evidence](https://github.com/tfgm-overlord/The-Original-s-Social-Lab/pull/11)")
         with gr.Tab("Observed pilot"):
             gr.Markdown(historic_text(data))
         with gr.Tab("Scoring playground"):
@@ -112,6 +151,11 @@ def make_app(data):
             initial=browse(data,"calibration","all",1)
             status=gr.Markdown(initial[0]); rows=gr.JSON(value=initial[1],label="Tasks and oracles")
             show.click(lambda s,c,p: browse(data,s,c,p),inputs=[split,category,page],outputs=[status,rows])
+        with gr.Tab("Accelerator preflight"):
+            gr.Markdown("Run a small deterministic 512×512 float32 matrix multiplication on an allocated GPU and compare it exactly against a CPU reference. This consumes only the bounded ZeroGPU request and is not model inference.")
+            gpu_button=gr.Button("Run GPU preflight")
+            gpu_result=gr.JSON(label="Actual accelerator receipt")
+            gpu_button.click(gpu_probe,inputs=[],outputs=gpu_result)
         with gr.Tab("Role architecture"):
             gr.Markdown(roles_text(data))
         gr.Markdown("Snapshot from the shared TOSL GitHub research portfolio. Local CPU checks and hosted display are not evidence of real swarm execution.")
