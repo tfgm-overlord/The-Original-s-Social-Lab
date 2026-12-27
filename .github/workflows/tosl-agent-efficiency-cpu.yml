@@ -32,7 +32,7 @@ jobs:
       - name: Validate scorer and oracle
         working-directory: research/agent-efficiency-lab
         run: |
-          python -B -m unittest -v test_score_receipts.py test_build_manifest.py
+          python -B -m unittest -v test_score_receipts.py test_build_manifest.py test_demo.py
           python -B score_receipts.py fixtures/synthetic-manifest.json fixtures/synthetic-receipts.json
           python -B build_manifest.py /tmp/tosl-generated-manifests
           diff manifests/calibration-manifest.json /tmp/tosl-generated-manifests/calibration-manifest.json
