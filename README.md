@@ -64,6 +64,10 @@ One active line of research concerns **state integrity in long-running AI agents
 
 Current evidence does **not** establish that a particular storage representation, graph structure, or state-ledger design solves agent-level problems. Those questions are being treated as experiments.
 
+## Agent efficiency and accelerator research
+
+A new, separately scoped [TOSL Agent Efficiency Lab](research/agent-efficiency-lab/README.md) connects the measured SmolSwarm pilot to proposed reproducible agent, accelerator and artifact-state benchmarks. It does not assert that more agents are always better. The [folder-based agent organisation](agents/README.md) defines 64 inactive specialist contracts, not a running system.
+
 ## Public/private boundary
 
 The boundary is intentionally asymmetric:

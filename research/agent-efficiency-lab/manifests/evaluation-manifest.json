@@ -1,0 +1,1214 @@
+{
+  "schema": "tosl.integer-manifest.v1",
+  "provenance": "deterministically generated synthetic tasks; not model output",
+  "split": "evaluation",
+  "generator_seed": 98137,
+  "trials": [
+    4200,
+    4201,
+    4202
+  ],
+  "max_output_tokens_per_arm": 2048,
+  "tasks": [
+    {
+      "task_id": "evaluation-001",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 18 strictly below 5398 that are not divisible by 12. End with FINAL: <integer>.",
+      "expected": 150
+    },
+    {
+      "task_id": "evaluation-002",
+      "category": "state",
+      "prompt": "A counter starts at 460. Apply these signed changes in the written order: [19, -21, -17, 20, 22, -23, 17, 30]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 507
+    },
+    {
+      "task_id": "evaluation-003",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 54; for i in range(8): x = (x * 8 + i + 2) % 220. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 185
+    },
+    {
+      "task_id": "evaluation-004",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 4; only edges listed exist, with positive costs: 0->1: 6; 0->2: 29; 0->3: 15; 0->4: 28; 1->2: 9; 1->3: 30; 2->3: 13; 2->4: 1; 3->4: 2. What is the lowest total path cost from 0 to 4? End with FINAL: <integer>.",
+      "expected": 16
+    },
+    {
+      "task_id": "evaluation-005",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 8 strictly below 5739 that are not divisible by 31. End with FINAL: <integer>.",
+      "expected": 694
+    },
+    {
+      "task_id": "evaluation-006",
+      "category": "state",
+      "prompt": "A counter starts at 334. Apply these signed changes in the written order: [38, 33, 5, 0, -2, -26, 38, -20, 27, 30, -29]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 428
+    },
+    {
+      "task_id": "evaluation-007",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 23; for i in range(12): x = (x * 2 + i + 2) % 116. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 109
+    },
+    {
+      "task_id": "evaluation-008",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 5; only edges listed exist, with positive costs: 0->1: 4; 0->5: 7; 1->2: 18; 1->5: 22; 2->3: 16; 2->5: 23; 3->4: 17; 3->5: 27; 4->5: 11. What is the lowest total path cost from 0 to 5? End with FINAL: <integer>.",
+      "expected": 7
+    },
+    {
+      "task_id": "evaluation-009",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 25 strictly below 860 that are not divisible by 12. End with FINAL: <integer>.",
+      "expected": 32
+    },
+    {
+      "task_id": "evaluation-010",
+      "category": "state",
+      "prompt": "A counter starts at 287. Apply these signed changes in the written order: [0, -28, -30, 6, -19, 26, 1]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 243
+    },
+    {
+      "task_id": "evaluation-011",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 65; for i in range(10): x = (x * 3 + i + 4) % 75. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 13
+    },
+    {
+      "task_id": "evaluation-012",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 4; only edges listed exist, with positive costs: 0->1: 10; 0->2: 15; 0->4: 28; 1->2: 8; 1->3: 20; 2->3: 9; 2->4: 29; 3->4: 11. What is the lowest total path cost from 0 to 4? End with FINAL: <integer>.",
+      "expected": 28
+    },
+    {
+      "task_id": "evaluation-013",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 30 strictly below 14553 that are not divisible by 16. End with FINAL: <integer>.",
+      "expected": 425
+    },
+    {
+      "task_id": "evaluation-014",
+      "category": "state",
+      "prompt": "A counter starts at 27. Apply these signed changes in the written order: [38, -30, -25, -11, 13, 14, -21, 39, 28, -8, -15]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 60
+    },
+    {
+      "task_id": "evaluation-015",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 40; for i in range(17): x = (x * 6 + i + 8) % 78. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 72
+    },
+    {
+      "task_id": "evaluation-016",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 6; only edges listed exist, with positive costs: 0->1: 12; 0->3: 7; 0->6: 9; 1->2: 11; 1->3: 17; 1->4: 2; 1->5: 25; 1->6: 7; 2->3: 9; 2->5: 13; 3->4: 10; 4->5: 1; 5->6: 4. What is the lowest total path cost from 0 to 6? End with FINAL: <integer>.",
+      "expected": 9
+    },
+    {
+      "task_id": "evaluation-017",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 34 strictly below 17059 that are not divisible by 33. End with FINAL: <integer>.",
+      "expected": 486
+    },
+    {
+      "task_id": "evaluation-018",
+      "category": "state",
+      "prompt": "A counter starts at 325. Apply these signed changes in the written order: [17, 7, 23, -9, -14, 8, -16]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 341
+    },
+    {
+      "task_id": "evaluation-019",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 16; for i in range(18): x = (x * 7 + i + 1) % 139. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 41
+    },
+    {
+      "task_id": "evaluation-020",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 6; only edges listed exist, with positive costs: 0->1: 10; 0->2: 3; 0->3: 19; 0->4: 8; 0->5: 4; 1->2: 4; 1->3: 2; 1->4: 26; 1->5: 14; 2->3: 16; 2->6: 12; 3->4: 9; 3->5: 29; 3->6: 15; 4->5: 19; 4->6: 3; 5->6: 15. What is the lowest total path cost from 0 to 6? End with FINAL: <integer>.",
+      "expected": 11
+    },
+    {
+      "task_id": "evaluation-021",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 17 strictly below 17774 that are not divisible by 4. End with FINAL: <integer>.",
+      "expected": 784
+    },
+    {
+      "task_id": "evaluation-022",
+      "category": "state",
+      "prompt": "A counter starts at 62. Apply these signed changes in the written order: [30, -24, 22, 23, -5, -15, 27, 34, 6, 37, 15]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 212
+    },
+    {
+      "task_id": "evaluation-023",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 5; for i in range(5): x = (x * 4 + i + 6) % 102. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 36
+    },
+    {
+      "task_id": "evaluation-024",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 4; only edges listed exist, with positive costs: 0->1: 15; 1->2: 3; 1->3: 8; 2->3: 18; 2->4: 9; 3->4: 1. What is the lowest total path cost from 0 to 4? End with FINAL: <integer>.",
+      "expected": 24
+    },
+    {
+      "task_id": "evaluation-025",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 14 strictly below 2783 that are not divisible by 4. End with FINAL: <integer>.",
+      "expected": 99
+    },
+    {
+      "task_id": "evaluation-026",
+      "category": "state",
+      "prompt": "A counter starts at 249. Apply these signed changes in the written order: [12, 0, 19, 24, -10, -5, 27]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 316
+    },
+    {
+      "task_id": "evaluation-027",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 8; for i in range(15): x = (x * 2 + i + 7) % 69. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 3
+    },
+    {
+      "task_id": "evaluation-028",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 5; only edges listed exist, with positive costs: 0->1: 17; 0->2: 26; 1->2: 5; 1->3: 26; 1->4: 3; 2->3: 4; 2->5: 14; 3->4: 8; 3->5: 23; 4->5: 8. What is the lowest total path cost from 0 to 5? End with FINAL: <integer>.",
+      "expected": 28
+    },
+    {
+      "task_id": "evaluation-029",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 12 strictly below 10564 that are not divisible by 25. End with FINAL: <integer>.",
+      "expected": 845
+    },
+    {
+      "task_id": "evaluation-030",
+      "category": "state",
+      "prompt": "A counter starts at 55. Apply these signed changes in the written order: [18, 30, -15, -27, 3, -30, 35, -9]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 60
+    },
+    {
+      "task_id": "evaluation-031",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 8; for i in range(17): x = (x * 9 + i + 5) % 165. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 0
+    },
+    {
+      "task_id": "evaluation-032",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 4; only edges listed exist, with positive costs: 0->1: 18; 0->2: 9; 0->3: 19; 0->4: 27; 1->2: 2; 2->3: 7; 2->4: 8; 3->4: 19. What is the lowest total path cost from 0 to 4? End with FINAL: <integer>.",
+      "expected": 17
+    },
+    {
+      "task_id": "evaluation-033",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 23 strictly below 4801 that are not divisible by 12. End with FINAL: <integer>.",
+      "expected": 191
+    },
+    {
+      "task_id": "evaluation-034",
+      "category": "state",
+      "prompt": "A counter starts at 165. Apply these signed changes in the written order: [-26, -17, 28, -2, -20]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 128
+    },
+    {
+      "task_id": "evaluation-035",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 28; for i in range(8): x = (x * 5 + i + 1) % 58. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 12
+    },
+    {
+      "task_id": "evaluation-036",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 7; only edges listed exist, with positive costs: 0->1: 6; 0->2: 8; 0->3: 4; 0->7: 20; 1->2: 13; 1->3: 22; 1->6: 15; 1->7: 4; 2->3: 7; 2->4: 19; 2->6: 18; 2->7: 22; 3->4: 4; 3->5: 3; 3->7: 23; 4->5: 12; 4->6: 23; 4->7: 11; 5->6: 4; 5->7: 4; 6->7: 10. What is the lowest total path cost from 0 to 7? End with FINAL: <integer>.",
+      "expected": 10
+    },
+    {
+      "task_id": "evaluation-037",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 25 strictly below 19631 that are not divisible by 33. End with FINAL: <integer>.",
+      "expected": 762
+    },
+    {
+      "task_id": "evaluation-038",
+      "category": "state",
+      "prompt": "A counter starts at 446. Apply these signed changes in the written order: [-3, 39, 1, -12, 38, 17]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 526
+    },
+    {
+      "task_id": "evaluation-039",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 34; for i in range(13): x = (x * 3 + i + 13) % 206. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 163
+    },
+    {
+      "task_id": "evaluation-040",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 7; only edges listed exist, with positive costs: 0->1: 13; 0->3: 14; 0->5: 6; 0->6: 24; 1->2: 9; 1->3: 14; 1->4: 10; 1->5: 18; 1->7: 27; 2->3: 11; 2->4: 2; 2->5: 2; 3->4: 9; 3->6: 15; 3->7: 25; 4->5: 7; 4->6: 20; 4->7: 24; 5->6: 19; 5->7: 18; 6->7: 12. What is the lowest total path cost from 0 to 7? End with FINAL: <integer>.",
+      "expected": 24
+    },
+    {
+      "task_id": "evaluation-041",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 25 strictly below 8546 that are not divisible by 33. End with FINAL: <integer>.",
+      "expected": 331
+    },
+    {
+      "task_id": "evaluation-042",
+      "category": "state",
+      "prompt": "A counter starts at 347. Apply these signed changes in the written order: [-16, 9, 23, 7, -1, -11, 32, 22, -5, -24]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 383
+    },
+    {
+      "task_id": "evaluation-043",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 13; for i in range(19): x = (x * 6 + i + 10) % 165. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 4
+    },
+    {
+      "task_id": "evaluation-044",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 5; only edges listed exist, with positive costs: 0->1: 6; 0->4: 7; 1->2: 11; 2->3: 13; 2->4: 25; 3->4: 11; 3->5: 2; 4->5: 12. What is the lowest total path cost from 0 to 5? End with FINAL: <integer>.",
+      "expected": 19
+    },
+    {
+      "task_id": "evaluation-045",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 5 strictly below 789 that are not divisible by 10. End with FINAL: <integer>.",
+      "expected": 79
+    },
+    {
+      "task_id": "evaluation-046",
+      "category": "state",
+      "prompt": "A counter starts at 438. Apply these signed changes in the written order: [21, -4, -26, 20, 17, 28, -1, 11]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 504
+    },
+    {
+      "task_id": "evaluation-047",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 23; for i in range(8): x = (x * 7 + i + 6) % 194. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 131
+    },
+    {
+      "task_id": "evaluation-048",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 6; only edges listed exist, with positive costs: 0->1: 16; 0->3: 12; 1->2: 16; 1->4: 6; 2->3: 10; 2->6: 18; 3->4: 16; 4->5: 17; 5->6: 4. What is the lowest total path cost from 0 to 6? End with FINAL: <integer>.",
+      "expected": 43
+    },
+    {
+      "task_id": "evaluation-049",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 4 strictly below 12297 that are not divisible by 32. End with FINAL: <integer>.",
+      "expected": 2690
+    },
+    {
+      "task_id": "evaluation-050",
+      "category": "state",
+      "prompt": "A counter starts at 382. Apply these signed changes in the written order: [21, 0, -8, -5, 12, -21, -17, -1]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 363
+    },
+    {
+      "task_id": "evaluation-051",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 61; for i in range(17): x = (x * 9 + i + 8) % 207. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 60
+    },
+    {
+      "task_id": "evaluation-052",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 5; only edges listed exist, with positive costs: 0->1: 2; 0->2: 27; 0->4: 6; 1->2: 13; 2->3: 8; 2->4: 30; 3->4: 1; 4->5: 17. What is the lowest total path cost from 0 to 5? End with FINAL: <integer>.",
+      "expected": 23
+    },
+    {
+      "task_id": "evaluation-053",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 22 strictly below 8310 that are not divisible by 11. End with FINAL: <integer>.",
+      "expected": 0
+    },
+    {
+      "task_id": "evaluation-054",
+      "category": "state",
+      "prompt": "A counter starts at 146. Apply these signed changes in the written order: [16, 4, 22, 30, 31, 31]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 280
+    },
+    {
+      "task_id": "evaluation-055",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 39; for i in range(19): x = (x * 3 + i + 11) % 155. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 18
+    },
+    {
+      "task_id": "evaluation-056",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 5; only edges listed exist, with positive costs: 0->1: 8; 0->2: 7; 0->3: 9; 1->2: 8; 1->3: 22; 1->5: 17; 2->3: 10; 2->4: 16; 2->5: 18; 3->4: 17; 3->5: 20; 4->5: 16. What is the lowest total path cost from 0 to 5? End with FINAL: <integer>.",
+      "expected": 25
+    },
+    {
+      "task_id": "evaluation-057",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 8 strictly below 1770 that are not divisible by 31. End with FINAL: <integer>.",
+      "expected": 214
+    },
+    {
+      "task_id": "evaluation-058",
+      "category": "state",
+      "prompt": "A counter starts at 268. Apply these signed changes in the written order: [38, 33, -10, -5, 39, -20, -10, 15, 2]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 350
+    },
+    {
+      "task_id": "evaluation-059",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 20; for i in range(18): x = (x * 2 + i + 7) % 204. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 86
+    },
+    {
+      "task_id": "evaluation-060",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 4; only edges listed exist, with positive costs: 0->1: 9; 0->4: 9; 1->2: 3; 1->3: 7; 1->4: 3; 2->3: 5; 2->4: 28; 3->4: 13. What is the lowest total path cost from 0 to 4? End with FINAL: <integer>.",
+      "expected": 9
+    },
+    {
+      "task_id": "evaluation-061",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 5 strictly below 10429 that are not divisible by 25. End with FINAL: <integer>.",
+      "expected": 1668
+    },
+    {
+      "task_id": "evaluation-062",
+      "category": "state",
+      "prompt": "A counter starts at 392. Apply these signed changes in the written order: [-30, 6, 29, -23, 5, 15, -14, -22, 32, 8, 9]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 407
+    },
+    {
+      "task_id": "evaluation-063",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 58; for i in range(9): x = (x * 7 + i + 5) % 167. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 109
+    },
+    {
+      "task_id": "evaluation-064",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 6; only edges listed exist, with positive costs: 0->1: 12; 0->2: 24; 0->3: 11; 0->4: 13; 0->5: 2; 0->6: 7; 1->2: 16; 1->5: 17; 1->6: 15; 2->3: 11; 2->4: 14; 2->5: 13; 2->6: 23; 3->4: 12; 3->6: 26; 4->5: 11; 4->6: 5; 5->6: 9. What is the lowest total path cost from 0 to 6? End with FINAL: <integer>.",
+      "expected": 7
+    },
+    {
+      "task_id": "evaluation-065",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 9 strictly below 13656 that are not divisible by 8. End with FINAL: <integer>.",
+      "expected": 1328
+    },
+    {
+      "task_id": "evaluation-066",
+      "category": "state",
+      "prompt": "A counter starts at 305. Apply these signed changes in the written order: [9, 26, -13, -25, 30, 18, 6]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 356
+    },
+    {
+      "task_id": "evaluation-067",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 36; for i in range(15): x = (x * 8 + i + 8) % 51. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 15
+    },
+    {
+      "task_id": "evaluation-068",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 7; only edges listed exist, with positive costs: 0->1: 5; 0->3: 14; 0->5: 13; 0->6: 19; 0->7: 24; 1->2: 14; 1->3: 24; 1->4: 23; 1->5: 26; 1->6: 13; 1->7: 2; 2->3: 3; 2->4: 10; 3->4: 6; 3->6: 19; 3->7: 26; 4->5: 2; 4->6: 22; 4->7: 22; 5->6: 16; 5->7: 27; 6->7: 9. What is the lowest total path cost from 0 to 7? End with FINAL: <integer>.",
+      "expected": 7
+    },
+    {
+      "task_id": "evaluation-069",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 8 strictly below 17773 that are not divisible by 12. End with FINAL: <integer>.",
+      "expected": 1481
+    },
+    {
+      "task_id": "evaluation-070",
+      "category": "state",
+      "prompt": "A counter starts at 450. Apply these signed changes in the written order: [14, -27, 22, -28, -9, -15, 12, 22, -1, -17, 3]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 426
+    },
+    {
+      "task_id": "evaluation-071",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 66; for i in range(19): x = (x * 9 + i + 2) % 185. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 85
+    },
+    {
+      "task_id": "evaluation-072",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 4; only edges listed exist, with positive costs: 0->1: 2; 0->3: 25; 1->2: 12; 1->3: 16; 2->3: 17; 3->4: 3. What is the lowest total path cost from 0 to 4? End with FINAL: <integer>.",
+      "expected": 21
+    },
+    {
+      "task_id": "evaluation-073",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 35 strictly below 19893 that are not divisible by 21. End with FINAL: <integer>.",
+      "expected": 379
+    },
+    {
+      "task_id": "evaluation-074",
+      "category": "state",
+      "prompt": "A counter starts at 103. Apply these signed changes in the written order: [39, -7, 8, 31, -1, 10]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 183
+    },
+    {
+      "task_id": "evaluation-075",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 56; for i in range(14): x = (x * 6 + i + 14) % 80. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 43
+    },
+    {
+      "task_id": "evaluation-076",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 6; only edges listed exist, with positive costs: 0->1: 14; 0->2: 3; 0->3: 18; 0->6: 4; 1->2: 18; 1->3: 20; 1->6: 2; 2->3: 7; 2->4: 27; 2->5: 8; 2->6: 9; 3->4: 19; 4->5: 9; 4->6: 21; 5->6: 6. What is the lowest total path cost from 0 to 6? End with FINAL: <integer>.",
+      "expected": 4
+    },
+    {
+      "task_id": "evaluation-077",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 32 strictly below 11214 that are not divisible by 15. End with FINAL: <integer>.",
+      "expected": 327
+    },
+    {
+      "task_id": "evaluation-078",
+      "category": "state",
+      "prompt": "A counter starts at 159. Apply these signed changes in the written order: [-22, -18, 23, 6, 11, -28, 5, 20, -12, 9, -1]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 152
+    },
+    {
+      "task_id": "evaluation-079",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 66; for i in range(10): x = (x * 8 + i + 6) % 186. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 131
+    },
+    {
+      "task_id": "evaluation-080",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 5; only edges listed exist, with positive costs: 0->1: 9; 0->2: 16; 0->3: 6; 0->4: 6; 1->2: 9; 1->3: 14; 1->4: 9; 1->5: 3; 2->3: 16; 2->4: 15; 2->5: 11; 3->4: 7; 4->5: 11. What is the lowest total path cost from 0 to 5? End with FINAL: <integer>.",
+      "expected": 12
+    },
+    {
+      "task_id": "evaluation-081",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 19 strictly below 8123 that are not divisible by 21. End with FINAL: <integer>.",
+      "expected": 407
+    },
+    {
+      "task_id": "evaluation-082",
+      "category": "state",
+      "prompt": "A counter starts at 126. Apply these signed changes in the written order: [16, 12, 18, -12, 22, -20, 16, -17, 14, -15, -11]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 149
+    },
+    {
+      "task_id": "evaluation-083",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 28; for i in range(13): x = (x * 3 + i + 14) % 187. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 14
+    },
+    {
+      "task_id": "evaluation-084",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 6; only edges listed exist, with positive costs: 0->1: 6; 0->3: 10; 1->2: 3; 1->3: 5; 2->3: 5; 2->4: 27; 2->6: 5; 3->4: 11; 4->5: 17; 5->6: 16. What is the lowest total path cost from 0 to 6? End with FINAL: <integer>.",
+      "expected": 14
+    },
+    {
+      "task_id": "evaluation-085",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 15 strictly below 6483 that are not divisible by 26. End with FINAL: <integer>.",
+      "expected": 416
+    },
+    {
+      "task_id": "evaluation-086",
+      "category": "state",
+      "prompt": "A counter starts at 328. Apply these signed changes in the written order: [13, -3, -19, 37, 24]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 380
+    },
+    {
+      "task_id": "evaluation-087",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 46; for i in range(6): x = (x * 8 + i + 14) % 123. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 70
+    },
+    {
+      "task_id": "evaluation-088",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 5; only edges listed exist, with positive costs: 0->1: 14; 0->2: 28; 0->4: 3; 1->2: 9; 1->4: 26; 2->3: 19; 2->4: 5; 3->4: 7; 3->5: 18; 4->5: 17. What is the lowest total path cost from 0 to 5? End with FINAL: <integer>.",
+      "expected": 20
+    },
+    {
+      "task_id": "evaluation-089",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 33 strictly below 13973 that are not divisible by 2. End with FINAL: <integer>.",
+      "expected": 212
+    },
+    {
+      "task_id": "evaluation-090",
+      "category": "state",
+      "prompt": "A counter starts at 437. Apply these signed changes in the written order: [-13, 26, -6, -6, 0, 31, -5, -29, -1]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 434
+    },
+    {
+      "task_id": "evaluation-091",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 34; for i in range(17): x = (x * 7 + i + 10) % 150. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 112
+    },
+    {
+      "task_id": "evaluation-092",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 7; only edges listed exist, with positive costs: 0->1: 11; 0->2: 12; 0->3: 17; 0->7: 19; 1->2: 10; 1->3: 15; 1->4: 30; 1->5: 9; 1->7: 5; 2->3: 19; 2->4: 26; 2->6: 2; 2->7: 7; 3->4: 5; 3->5: 12; 3->6: 23; 3->7: 30; 4->5: 6; 5->6: 11; 5->7: 29; 6->7: 1. What is the lowest total path cost from 0 to 7? End with FINAL: <integer>.",
+      "expected": 15
+    },
+    {
+      "task_id": "evaluation-093",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 36 strictly below 116 that are not divisible by 21. End with FINAL: <integer>.",
+      "expected": 3
+    },
+    {
+      "task_id": "evaluation-094",
+      "category": "state",
+      "prompt": "A counter starts at 318. Apply these signed changes in the written order: [16, -25, -19, -16, -5, -25, 15, 5, 32, 34]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 330
+    },
+    {
+      "task_id": "evaluation-095",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 20; for i in range(4): x = (x * 5 + i + 4) % 154. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 72
+    },
+    {
+      "task_id": "evaluation-096",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 5; only edges listed exist, with positive costs: 0->1: 6; 0->3: 26; 0->5: 12; 1->2: 19; 1->3: 4; 1->4: 21; 2->3: 1; 2->4: 24; 3->4: 10; 3->5: 3; 4->5: 18. What is the lowest total path cost from 0 to 5? End with FINAL: <integer>.",
+      "expected": 12
+    },
+    {
+      "task_id": "evaluation-097",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 9 strictly below 491 that are not divisible by 17. End with FINAL: <integer>.",
+      "expected": 51
+    },
+    {
+      "task_id": "evaluation-098",
+      "category": "state",
+      "prompt": "A counter starts at 295. Apply these signed changes in the written order: [-6, -3, 23, -10, -4]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 295
+    },
+    {
+      "task_id": "evaluation-099",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 68; for i in range(6): x = (x * 5 + i + 12) % 122. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 25
+    },
+    {
+      "task_id": "evaluation-100",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 5; only edges listed exist, with positive costs: 0->1: 5; 0->4: 4; 0->5: 1; 1->2: 6; 1->3: 12; 1->4: 20; 2->3: 11; 2->4: 30; 3->4: 11; 4->5: 15. What is the lowest total path cost from 0 to 5? End with FINAL: <integer>.",
+      "expected": 1
+    },
+    {
+      "task_id": "evaluation-101",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 23 strictly below 1671 that are not divisible by 17. End with FINAL: <integer>.",
+      "expected": 68
+    },
+    {
+      "task_id": "evaluation-102",
+      "category": "state",
+      "prompt": "A counter starts at 265. Apply these signed changes in the written order: [-25, -14, -4, -18, -26, 0, 4, -2, -1, 25]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 204
+    },
+    {
+      "task_id": "evaluation-103",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 40; for i in range(17): x = (x * 5 + i + 5) % 82. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 1
+    },
+    {
+      "task_id": "evaluation-104",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 5; only edges listed exist, with positive costs: 0->1: 9; 0->4: 18; 1->2: 10; 1->3: 24; 1->4: 15; 2->3: 13; 2->4: 10; 2->5: 15; 3->4: 2; 3->5: 20; 4->5: 8. What is the lowest total path cost from 0 to 5? End with FINAL: <integer>.",
+      "expected": 26
+    },
+    {
+      "task_id": "evaluation-105",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 34 strictly below 2983 that are not divisible by 25. End with FINAL: <integer>.",
+      "expected": 84
+    },
+    {
+      "task_id": "evaluation-106",
+      "category": "state",
+      "prompt": "A counter starts at 64. Apply these signed changes in the written order: [31, 15, 15, -10, 5, -15, -13, 5]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 97
+    },
+    {
+      "task_id": "evaluation-107",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 41; for i in range(13): x = (x * 7 + i + 4) % 126. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 9
+    },
+    {
+      "task_id": "evaluation-108",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 5; only edges listed exist, with positive costs: 0->1: 17; 0->2: 5; 0->3: 27; 1->2: 16; 1->3: 9; 2->3: 11; 2->4: 1; 3->4: 11; 4->5: 4. What is the lowest total path cost from 0 to 5? End with FINAL: <integer>.",
+      "expected": 10
+    },
+    {
+      "task_id": "evaluation-109",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 17 strictly below 12945 that are not divisible by 13. End with FINAL: <integer>.",
+      "expected": 703
+    },
+    {
+      "task_id": "evaluation-110",
+      "category": "state",
+      "prompt": "A counter starts at 264. Apply these signed changes in the written order: [37, 24, 34, -16, 39, 3, -11, -28, -24, 29, 10]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 361
+    },
+    {
+      "task_id": "evaluation-111",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 67; for i in range(19): x = (x * 5 + i + 8) % 73. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 0
+    },
+    {
+      "task_id": "evaluation-112",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 4; only edges listed exist, with positive costs: 0->1: 19; 0->2: 21; 0->3: 24; 1->2: 16; 1->3: 29; 1->4: 23; 2->3: 1; 3->4: 16. What is the lowest total path cost from 0 to 4? End with FINAL: <integer>.",
+      "expected": 38
+    },
+    {
+      "task_id": "evaluation-113",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 2 strictly below 10982 that are not divisible by 23. End with FINAL: <integer>.",
+      "expected": 5252
+    },
+    {
+      "task_id": "evaluation-114",
+      "category": "state",
+      "prompt": "A counter starts at 282. Apply these signed changes in the written order: [-16, -17, 38, -7, 6]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 286
+    },
+    {
+      "task_id": "evaluation-115",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 68; for i in range(10): x = (x * 4 + i + 13) % 129. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 42
+    },
+    {
+      "task_id": "evaluation-116",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 6; only edges listed exist, with positive costs: 0->1: 11; 0->2: 29; 0->5: 4; 0->6: 2; 1->2: 2; 1->3: 30; 1->4: 24; 2->3: 6; 2->5: 5; 2->6: 26; 3->4: 14; 3->5: 12; 4->5: 8; 5->6: 1. What is the lowest total path cost from 0 to 6? End with FINAL: <integer>.",
+      "expected": 2
+    },
+    {
+      "task_id": "evaluation-117",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 3 strictly below 1587 that are not divisible by 17. End with FINAL: <integer>.",
+      "expected": 497
+    },
+    {
+      "task_id": "evaluation-118",
+      "category": "state",
+      "prompt": "A counter starts at 479. Apply these signed changes in the written order: [-12, 6, 24, 0, 38, 21, -30, -3]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 523
+    },
+    {
+      "task_id": "evaluation-119",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 51; for i in range(14): x = (x * 3 + i + 10) % 218. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 128
+    },
+    {
+      "task_id": "evaluation-120",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 7; only edges listed exist, with positive costs: 0->1: 1; 0->2: 7; 0->3: 12; 0->6: 12; 1->2: 2; 1->5: 9; 1->6: 17; 1->7: 6; 2->3: 16; 2->4: 9; 2->5: 25; 2->6: 13; 2->7: 10; 3->4: 14; 3->7: 19; 4->5: 10; 5->6: 6; 5->7: 29; 6->7: 6. What is the lowest total path cost from 0 to 7? End with FINAL: <integer>.",
+      "expected": 7
+    },
+    {
+      "task_id": "evaluation-121",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 10 strictly below 10928 that are not divisible by 18. End with FINAL: <integer>.",
+      "expected": 971
+    },
+    {
+      "task_id": "evaluation-122",
+      "category": "state",
+      "prompt": "A counter starts at 495. Apply these signed changes in the written order: [12, -15, 15, -14, 10, 39, -5, 8, 25, 22, 28]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 620
+    },
+    {
+      "task_id": "evaluation-123",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 45; for i in range(16): x = (x * 8 + i + 2) % 123. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 89
+    },
+    {
+      "task_id": "evaluation-124",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 4; only edges listed exist, with positive costs: 0->1: 19; 0->2: 9; 0->3: 21; 1->2: 13; 1->3: 22; 1->4: 24; 2->3: 8; 3->4: 7. What is the lowest total path cost from 0 to 4? End with FINAL: <integer>.",
+      "expected": 24
+    },
+    {
+      "task_id": "evaluation-125",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 23 strictly below 15962 that are not divisible by 24. End with FINAL: <integer>.",
+      "expected": 665
+    },
+    {
+      "task_id": "evaluation-126",
+      "category": "state",
+      "prompt": "A counter starts at 226. Apply these signed changes in the written order: [16, -19, 33, -9, -26, 31, 31, 19, 15]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 317
+    },
+    {
+      "task_id": "evaluation-127",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 50; for i in range(13): x = (x * 3 + i + 13) % 61. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 55
+    },
+    {
+      "task_id": "evaluation-128",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 6; only edges listed exist, with positive costs: 0->1: 2; 0->3: 25; 1->2: 9; 1->3: 9; 1->5: 10; 1->6: 24; 2->3: 15; 2->4: 17; 2->6: 17; 3->4: 9; 3->5: 28; 3->6: 4; 4->5: 8; 5->6: 4. What is the lowest total path cost from 0 to 6? End with FINAL: <integer>.",
+      "expected": 15
+    },
+    {
+      "task_id": "evaluation-129",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 32 strictly below 5885 that are not divisible by 13. End with FINAL: <integer>.",
+      "expected": 169
+    },
+    {
+      "task_id": "evaluation-130",
+      "category": "state",
+      "prompt": "A counter starts at 60. Apply these signed changes in the written order: [-10, -11, 31, 36, -17, 27]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 116
+    },
+    {
+      "task_id": "evaluation-131",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 65; for i in range(17): x = (x * 5 + i + 12) % 82. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 69
+    },
+    {
+      "task_id": "evaluation-132",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 7; only edges listed exist, with positive costs: 0->1: 7; 0->2: 13; 0->6: 17; 1->2: 10; 1->3: 14; 1->7: 28; 2->3: 17; 2->6: 23; 2->7: 15; 3->4: 17; 3->5: 24; 3->6: 23; 3->7: 16; 4->5: 5; 4->7: 4; 5->6: 5; 5->7: 26; 6->7: 14. What is the lowest total path cost from 0 to 7? End with FINAL: <integer>.",
+      "expected": 28
+    },
+    {
+      "task_id": "evaluation-133",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 10 strictly below 6935 that are not divisible by 3. End with FINAL: <integer>.",
+      "expected": 462
+    },
+    {
+      "task_id": "evaluation-134",
+      "category": "state",
+      "prompt": "A counter starts at 415. Apply these signed changes in the written order: [-22, 25, -17, 33, 27, -8, -13, -9, -14, 14]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 431
+    },
+    {
+      "task_id": "evaluation-135",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 64; for i in range(11): x = (x * 8 + i + 5) % 53. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 24
+    },
+    {
+      "task_id": "evaluation-136",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 6; only edges listed exist, with positive costs: 0->1: 17; 0->3: 11; 0->4: 5; 0->6: 4; 1->2: 18; 1->4: 28; 1->5: 19; 2->3: 5; 2->4: 7; 2->5: 14; 2->6: 8; 3->4: 1; 3->6: 15; 4->5: 4; 5->6: 19. What is the lowest total path cost from 0 to 6? End with FINAL: <integer>.",
+      "expected": 4
+    },
+    {
+      "task_id": "evaluation-137",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 21 strictly below 14324 that are not divisible by 18. End with FINAL: <integer>.",
+      "expected": 569
+    },
+    {
+      "task_id": "evaluation-138",
+      "category": "state",
+      "prompt": "A counter starts at 206. Apply these signed changes in the written order: [25, 13, 26, -23, -13, 32]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 266
+    },
+    {
+      "task_id": "evaluation-139",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 40; for i in range(5): x = (x * 9 + i + 2) % 140. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 24
+    },
+    {
+      "task_id": "evaluation-140",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 6; only edges listed exist, with positive costs: 0->1: 8; 0->2: 2; 0->3: 18; 0->6: 1; 1->2: 10; 1->3: 18; 1->4: 29; 1->5: 10; 2->3: 10; 2->4: 22; 2->5: 1; 2->6: 3; 3->4: 15; 3->6: 14; 4->5: 15; 5->6: 7. What is the lowest total path cost from 0 to 6? End with FINAL: <integer>.",
+      "expected": 1
+    },
+    {
+      "task_id": "evaluation-141",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 27 strictly below 937 that are not divisible by 28. End with FINAL: <integer>.",
+      "expected": 33
+    },
+    {
+      "task_id": "evaluation-142",
+      "category": "state",
+      "prompt": "A counter starts at 145. Apply these signed changes in the written order: [38, 16, -16, 21, -13, 13, 26, 27, 19, 2]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 278
+    },
+    {
+      "task_id": "evaluation-143",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 61; for i in range(7): x = (x * 9 + i + 7) % 53. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 39
+    },
+    {
+      "task_id": "evaluation-144",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 5; only edges listed exist, with positive costs: 0->1: 2; 0->3: 24; 0->5: 1; 1->2: 15; 1->3: 15; 1->5: 19; 2->3: 18; 2->4: 12; 2->5: 3; 3->4: 6; 4->5: 7. What is the lowest total path cost from 0 to 5? End with FINAL: <integer>.",
+      "expected": 1
+    },
+    {
+      "task_id": "evaluation-145",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 18 strictly below 8690 that are not divisible by 23. End with FINAL: <integer>.",
+      "expected": 462
+    },
+    {
+      "task_id": "evaluation-146",
+      "category": "state",
+      "prompt": "A counter starts at 410. Apply these signed changes in the written order: [-9, 0, 22, -3, 9, 27, 2, -29]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 429
+    },
+    {
+      "task_id": "evaluation-147",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 56; for i in range(18): x = (x * 7 + i + 4) % 53. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 8
+    },
+    {
+      "task_id": "evaluation-148",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 4; only edges listed exist, with positive costs: 0->1: 16; 0->3: 21; 0->4: 18; 1->2: 15; 1->4: 10; 2->3: 19; 2->4: 10; 3->4: 7. What is the lowest total path cost from 0 to 4? End with FINAL: <integer>.",
+      "expected": 18
+    },
+    {
+      "task_id": "evaluation-149",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 31 strictly below 18970 that are not divisible by 23. End with FINAL: <integer>.",
+      "expected": 585
+    },
+    {
+      "task_id": "evaluation-150",
+      "category": "state",
+      "prompt": "A counter starts at 26. Apply these signed changes in the written order: [-10, 23, 8, -23, 16, 28, 12, 8]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 88
+    },
+    {
+      "task_id": "evaluation-151",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 29; for i in range(15): x = (x * 2 + i + 2) % 97. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 85
+    },
+    {
+      "task_id": "evaluation-152",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 4; only edges listed exist, with positive costs: 0->1: 7; 0->2: 2; 1->2: 1; 1->3: 15; 2->3: 19; 3->4: 6. What is the lowest total path cost from 0 to 4? End with FINAL: <integer>.",
+      "expected": 27
+    },
+    {
+      "task_id": "evaluation-153",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 31 strictly below 18375 that are not divisible by 24. End with FINAL: <integer>.",
+      "expected": 568
+    },
+    {
+      "task_id": "evaluation-154",
+      "category": "state",
+      "prompt": "A counter starts at 393. Apply these signed changes in the written order: [-20, 31, 39, 6, -2, -24, 19, -8]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 434
+    },
+    {
+      "task_id": "evaluation-155",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 43; for i in range(13): x = (x * 4 + i + 14) % 199. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 104
+    },
+    {
+      "task_id": "evaluation-156",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 5; only edges listed exist, with positive costs: 0->1: 13; 0->3: 16; 0->4: 2; 1->2: 14; 1->3: 8; 1->5: 25; 2->3: 12; 2->4: 3; 2->5: 1; 3->4: 6; 4->5: 18. What is the lowest total path cost from 0 to 5? End with FINAL: <integer>.",
+      "expected": 20
+    },
+    {
+      "task_id": "evaluation-157",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 34 strictly below 14839 that are not divisible by 25. End with FINAL: <integer>.",
+      "expected": 419
+    },
+    {
+      "task_id": "evaluation-158",
+      "category": "state",
+      "prompt": "A counter starts at 303. Apply these signed changes in the written order: [-15, 16, 4, 38, -12, -17]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 317
+    },
+    {
+      "task_id": "evaluation-159",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 70; for i in range(19): x = (x * 4 + i + 14) % 170. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 128
+    },
+    {
+      "task_id": "evaluation-160",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 4; only edges listed exist, with positive costs: 0->1: 14; 0->3: 3; 1->2: 13; 1->3: 1; 2->3: 1; 2->4: 1; 3->4: 15. What is the lowest total path cost from 0 to 4? End with FINAL: <integer>.",
+      "expected": 18
+    },
+    {
+      "task_id": "evaluation-161",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 3 strictly below 13381 that are not divisible by 5. End with FINAL: <integer>.",
+      "expected": 3568
+    },
+    {
+      "task_id": "evaluation-162",
+      "category": "state",
+      "prompt": "A counter starts at 58. Apply these signed changes in the written order: [25, 33, 36, -17, 17, -4, -20]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 128
+    },
+    {
+      "task_id": "evaluation-163",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 49; for i in range(19): x = (x * 5 + i + 2) % 53. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 40
+    },
+    {
+      "task_id": "evaluation-164",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 6; only edges listed exist, with positive costs: 0->1: 10; 0->2: 8; 0->3: 19; 0->4: 11; 0->5: 30; 0->6: 7; 1->2: 3; 1->3: 9; 1->4: 25; 1->6: 22; 2->3: 9; 2->4: 22; 2->5: 8; 2->6: 5; 3->4: 3; 3->6: 22; 4->5: 17; 5->6: 13. What is the lowest total path cost from 0 to 6? End with FINAL: <integer>.",
+      "expected": 7
+    },
+    {
+      "task_id": "evaluation-165",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 3 strictly below 17094 that are not divisible by 19. End with FINAL: <integer>.",
+      "expected": 5398
+    },
+    {
+      "task_id": "evaluation-166",
+      "category": "state",
+      "prompt": "A counter starts at 390. Apply these signed changes in the written order: [-11, 34, -21, 17, 27, -24]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 412
+    },
+    {
+      "task_id": "evaluation-167",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 19; for i in range(19): x = (x * 6 + i + 5) % 209. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 180
+    },
+    {
+      "task_id": "evaluation-168",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 6; only edges listed exist, with positive costs: 0->1: 12; 0->2: 7; 0->3: 27; 0->4: 23; 0->5: 23; 1->2: 14; 1->3: 20; 1->5: 9; 2->3: 10; 3->4: 16; 4->5: 2; 4->6: 28; 5->6: 14. What is the lowest total path cost from 0 to 6? End with FINAL: <integer>.",
+      "expected": 35
+    },
+    {
+      "task_id": "evaluation-169",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 4 strictly below 7136 that are not divisible by 26. End with FINAL: <integer>.",
+      "expected": 1646
+    },
+    {
+      "task_id": "evaluation-170",
+      "category": "state",
+      "prompt": "A counter starts at 412. Apply these signed changes in the written order: [11, 10, 23, 25, -21, -29, 32, 3, -9]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 457
+    },
+    {
+      "task_id": "evaluation-171",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 65; for i in range(6): x = (x * 2 + i + 6) % 152. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 35
+    },
+    {
+      "task_id": "evaluation-172",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 7; only edges listed exist, with positive costs: 0->1: 18; 0->2: 10; 0->6: 9; 0->7: 27; 1->2: 1; 1->4: 24; 1->5: 28; 1->6: 4; 1->7: 15; 2->3: 3; 2->6: 5; 2->7: 27; 3->4: 3; 3->5: 26; 4->5: 9; 5->6: 3; 5->7: 17; 6->7: 4. What is the lowest total path cost from 0 to 7? End with FINAL: <integer>.",
+      "expected": 13
+    },
+    {
+      "task_id": "evaluation-173",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 29 strictly below 17816 that are not divisible by 7. End with FINAL: <integer>.",
+      "expected": 527
+    },
+    {
+      "task_id": "evaluation-174",
+      "category": "state",
+      "prompt": "A counter starts at 387. Apply these signed changes in the written order: [-8, -21, 38, -21, -30]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 345
+    },
+    {
+      "task_id": "evaluation-175",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 10; for i in range(17): x = (x * 4 + i + 2) % 222. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 24
+    },
+    {
+      "task_id": "evaluation-176",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 7; only edges listed exist, with positive costs: 0->1: 11; 0->4: 27; 1->2: 15; 1->3: 6; 1->4: 2; 1->5: 15; 1->6: 6; 2->3: 10; 2->4: 10; 3->4: 17; 3->6: 9; 3->7: 1; 4->5: 12; 4->7: 13; 5->6: 9; 6->7: 1. What is the lowest total path cost from 0 to 7? End with FINAL: <integer>.",
+      "expected": 18
+    },
+    {
+      "task_id": "evaluation-177",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 33 strictly below 13977 that are not divisible by 16. End with FINAL: <integer>.",
+      "expected": 397
+    },
+    {
+      "task_id": "evaluation-178",
+      "category": "state",
+      "prompt": "A counter starts at 377. Apply these signed changes in the written order: [-5, 31, 3, -18, -12, 0, -8, 38, -29]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 377
+    },
+    {
+      "task_id": "evaluation-179",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 63; for i in range(10): x = (x * 5 + i + 11) % 216. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 182
+    },
+    {
+      "task_id": "evaluation-180",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 7; only edges listed exist, with positive costs: 0->1: 12; 0->2: 6; 0->4: 21; 0->5: 18; 0->7: 1; 1->2: 10; 1->6: 15; 1->7: 13; 2->3: 1; 2->4: 11; 2->6: 26; 2->7: 10; 3->4: 4; 3->6: 16; 3->7: 23; 4->5: 6; 4->7: 21; 5->6: 15; 5->7: 23; 6->7: 16. What is the lowest total path cost from 0 to 7? End with FINAL: <integer>.",
+      "expected": 1
+    },
+    {
+      "task_id": "evaluation-181",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 11 strictly below 12799 that are not divisible by 16. End with FINAL: <integer>.",
+      "expected": 1091
+    },
+    {
+      "task_id": "evaluation-182",
+      "category": "state",
+      "prompt": "A counter starts at 328. Apply these signed changes in the written order: [34, 2, 39, 16, 2]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 421
+    },
+    {
+      "task_id": "evaluation-183",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 54; for i in range(15): x = (x * 2 + i + 12) % 214. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 2
+    },
+    {
+      "task_id": "evaluation-184",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 4; only edges listed exist, with positive costs: 0->1: 9; 0->2: 18; 1->2: 17; 1->4: 30; 2->3: 15; 2->4: 16; 3->4: 6. What is the lowest total path cost from 0 to 4? End with FINAL: <integer>.",
+      "expected": 34
+    },
+    {
+      "task_id": "evaluation-185",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 2 strictly below 4124 that are not divisible by 10. End with FINAL: <integer>.",
+      "expected": 1649
+    },
+    {
+      "task_id": "evaluation-186",
+      "category": "state",
+      "prompt": "A counter starts at 352. Apply these signed changes in the written order: [3, 15, -23, 17, -2, 1, 12, 32, -13]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 394
+    },
+    {
+      "task_id": "evaluation-187",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 65; for i in range(16): x = (x * 6 + i + 10) % 128. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 5
+    },
+    {
+      "task_id": "evaluation-188",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 5; only edges listed exist, with positive costs: 0->1: 13; 0->2: 15; 0->3: 30; 0->4: 7; 1->2: 9; 1->3: 26; 1->5: 6; 2->3: 5; 2->4: 26; 3->4: 18; 4->5: 13. What is the lowest total path cost from 0 to 5? End with FINAL: <integer>.",
+      "expected": 19
+    },
+    {
+      "task_id": "evaluation-189",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 2 strictly below 17453 that are not divisible by 9. End with FINAL: <integer>.",
+      "expected": 7757
+    },
+    {
+      "task_id": "evaluation-190",
+      "category": "state",
+      "prompt": "A counter starts at 427. Apply these signed changes in the written order: [14, 28, 16, 30, 34, -6, 36, -3, -18, 27, 21]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 606
+    },
+    {
+      "task_id": "evaluation-191",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 62; for i in range(18): x = (x * 4 + i + 11) % 194. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 52
+    },
+    {
+      "task_id": "evaluation-192",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 6; only edges listed exist, with positive costs: 0->1: 5; 0->5: 27; 0->6: 27; 1->2: 1; 1->5: 1; 2->3: 14; 2->5: 16; 2->6: 19; 3->4: 11; 3->5: 21; 3->6: 6; 4->5: 6; 4->6: 8; 5->6: 16. What is the lowest total path cost from 0 to 6? End with FINAL: <integer>.",
+      "expected": 22
+    },
+    {
+      "task_id": "evaluation-193",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 33 strictly below 13599 that are not divisible by 35. End with FINAL: <integer>.",
+      "expected": 401
+    },
+    {
+      "task_id": "evaluation-194",
+      "category": "state",
+      "prompt": "A counter starts at 485. Apply these signed changes in the written order: [11, 32, 2, 36, -24, 17, -10, -16, 21]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 554
+    },
+    {
+      "task_id": "evaluation-195",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 51; for i in range(17): x = (x * 2 + i + 7) % 125. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 98
+    },
+    {
+      "task_id": "evaluation-196",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 4; only edges listed exist, with positive costs: 0->1: 4; 0->2: 1; 0->3: 9; 1->2: 6; 1->4: 10; 2->3: 16; 3->4: 8. What is the lowest total path cost from 0 to 4? End with FINAL: <integer>.",
+      "expected": 14
+    },
+    {
+      "task_id": "evaluation-197",
+      "category": "divisibility",
+      "prompt": "Count positive multiples of 21 strictly below 6617 that are not divisible by 16. End with FINAL: <integer>.",
+      "expected": 296
+    },
+    {
+      "task_id": "evaluation-198",
+      "category": "state",
+      "prompt": "A counter starts at 120. Apply these signed changes in the written order: [-19, 19, 3, -22, 11]. Reject a change only if it would make the counter negative; do not change the value on rejection. What is the final counter? End with FINAL: <integer>.",
+      "expected": 112
+    },
+    {
+      "task_id": "evaluation-199",
+      "category": "code_trace",
+      "prompt": "Trace this deterministic loop: x = 70; for i in range(16): x = (x * 2 + i + 3) % 199. What is x after the loop? range(n) runs i from 0 to n-1. End with FINAL: <integer>.",
+      "expected": 14
+    },
+    {
+      "task_id": "evaluation-200",
+      "category": "graph",
+      "prompt": "Directed acyclic graph nodes 0 through 4; only edges listed exist, with positive costs: 0->1: 15; 1->2: 4; 1->3: 5; 1->4: 11; 2->3: 19; 3->4: 19. What is the lowest total path cost from 0 to 4? End with FINAL: <integer>.",
+      "expected": 26
+    }
+  ]
+}
