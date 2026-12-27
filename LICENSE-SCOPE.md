@@ -9,6 +9,9 @@ The following newly authored research source files and CI configuration are lice
 - [`research/agent-efficiency-lab/test_build_manifest.py`](research/agent-efficiency-lab/test_build_manifest.py)
 - [`research/agent-efficiency-lab/demo.py`](research/agent-efficiency-lab/demo.py)
 - [`research/agent-efficiency-lab/test_demo.py`](research/agent-efficiency-lab/test_demo.py)
+- [`research/agent-efficiency-lab/hf_space/app.py`](research/agent-efficiency-lab/hf_space/app.py)
+- [`research/agent-efficiency-lab/hf_space/test_app.py`](research/agent-efficiency-lab/hf_space/test_app.py)
+- [`research/agent-efficiency-lab/hf_space/score_receipts.py`](research/agent-efficiency-lab/hf_space/score_receipts.py)
 - [`.github/workflows/tosl-agent-efficiency-cpu.yml`](.github/workflows/tosl-agent-efficiency-cpu.yml)
 
 Copyright 2026 The Original's Social Lab contributors, to the extent copyright subsists. SPDX identifier: Apache-2.0.

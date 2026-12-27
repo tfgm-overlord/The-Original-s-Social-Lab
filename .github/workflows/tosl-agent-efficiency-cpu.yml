@@ -37,3 +37,6 @@ jobs:
           python -B build_manifest.py /tmp/tosl-generated-manifests
           diff manifests/calibration-manifest.json /tmp/tosl-generated-manifests/calibration-manifest.json
           diff manifests/evaluation-manifest.json /tmp/tosl-generated-manifests/evaluation-manifest.json
+      - name: Validate the public Space adapter's CPU callbacks
+        working-directory: research/agent-efficiency-lab/hf_space
+        run: python -B -m unittest -v test_app.py

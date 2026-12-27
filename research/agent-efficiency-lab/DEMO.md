@@ -29,3 +29,7 @@ Tests exercise actual loopback HTTP, strict routes and escaping, historical/synt
 3. Run the CPU checks in the Space build and verify the app reaches Running, then perform public smoke tests without credentials or GPU billing. A grant request would refer to the canonical GitHub portfolio and this working CPU demo. Only after a separate approved accelerator extension, measurement, and proof that shared GPU limits are insufficient should a dedicated GPU grant be justified.
 
 The demo does not establish that Gradio is installed, a Hugging Face account is eligible for a grant, or a Space exists. The original demo and test scripts are included in the file-specific Apache-2.0 scope; no public host deployment or grant approval is implied.
+
+## Hosted mirror adapter
+
+The [HF Space adapter snapshot](hf_space/MIRROR.md) packages the public evidence, CPU scorer and Gradio controls. Run `python -B -m unittest -v test_app.py` in that directory for four CPU tests. Hosted Gradio execution and any future GPU inference are separately verified; these tests do not claim either.
