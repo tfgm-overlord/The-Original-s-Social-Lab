@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 The Original's Social Lab contributors
+# SPDX-License-Identifier: Apache-2.0
+
 """Strict CPU-only scorer for matched-budget integer-task receipts (v1)."""
 import argparse
 from collections import Counter

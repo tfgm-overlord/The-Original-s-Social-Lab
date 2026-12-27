@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 The Original's Social Lab contributors
+# SPDX-License-Identifier: Apache-2.0
+
 """Create deterministic synthetic integer tasks; no inference or dependencies."""
 import argparse
 import json

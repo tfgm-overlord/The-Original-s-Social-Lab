@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 The Original's Social Lab contributors
+# SPDX-License-Identifier: Apache-2.0
+
 """Synthetic CPU-only regression tests; no model output or run claims."""
 import copy
 import unittest

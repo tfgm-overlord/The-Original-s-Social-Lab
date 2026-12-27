@@ -85,4 +85,6 @@ PRIVATE TFGM
 
 Information may move from the private system into this repository only after it passes the disclosure boundary and is necessary for a public research purpose. Private implementation does not flow into the public repository merely because it is relevant.
 
+The original research scripts and CI configuration identified in [LICENSE-SCOPE.md](LICENSE-SCOPE.md) are Apache-2.0 licensed; this is not a repository-wide license.
+
 See [DISCLOSURE.md](DISCLOSURE.md) for the publication boundary and [UNKNOWN.md](UNKNOWN.md) for unresolved questions.

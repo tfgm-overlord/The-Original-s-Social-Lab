@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 The Original's Social Lab contributors
+# SPDX-License-Identifier: Apache-2.0
+
 """Tests for deterministic, disjoint task generation and independent integer oracles."""
 import unittest
 from build_manifest import build, one_task

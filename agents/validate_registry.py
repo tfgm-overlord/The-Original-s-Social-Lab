@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 The Original's Social Lab contributors
+# SPDX-License-Identifier: Apache-2.0
+
 """Check proposed role folder structure; no agent or model execution."""
 from pathlib import Path
 from collections import Counter
