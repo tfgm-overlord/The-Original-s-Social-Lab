@@ -39,3 +39,7 @@ Keep all outputs within [DISCLOSURE.md](../../DISCLOSURE.md). Only original/publ
 ## Interactive CPU demonstrator
 
 Run the [local MVP](DEMO.md) to inspect the historical GPU calibration, score built-in synthetic receipts, browse the 220 synthetic tasks, and review the inactive role registry. No inference or external calls are made. Seven additional regression tests cover the live loopback server and evidence labeling.
+
+## Local AI model selection (30 December 2026)
+
+The programme now also investigates a one-stop local AI discovery, admission, profiling and adaptive execution workflow, treating CPU and GPU as first-class lanes and explicitly labeling hybrid execution. [LABS v0.1 benchmark standard](LOCAL-AI-BENCHMARK-STANDARD-v0.1.md) defines privacy-preserving machine classes, independent correctness checks, all-attempt token accounting and evidence-qualified recommendations. [Source synthesis](LOCAL-AI-SOURCE-SYNTHESIS-2026-12-30.md) records prior art and current upstream contribution opportunities. This is a draft research direction, not a live inference controller or a comparative CPU/GPU result. Existing AE01 protocols and findings are preserved.
