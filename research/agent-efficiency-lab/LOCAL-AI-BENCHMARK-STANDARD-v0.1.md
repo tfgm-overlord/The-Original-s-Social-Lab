@@ -91,3 +91,37 @@ D: compare fixed-budget versus adaptive single-agent using same held-out cases; 
 E: controller/registry reports top valid configurations by user need, with uncertainty and reproducibility. Fail closed on changed hardware/runtime/weights until reverified. No default model is chosen solely by popularity or parameter count.
 
 This draft introduces no new license grant, bundled upstream files, model download, executable change, or third-party affiliation. Scope remains governed by [DISCLOSURE.md](../../DISCLOSURE.md).
+
+
+## 10. ROLL-NODD design verification — 30 December 2026
+
+**Overall: HOLD for production and real model comparisons.** Reviewed and attacked the proposed selection rules; the following checks exercise a new isolated synthetic reference policy, not the existing runtime or a model. No real device, network, model download, remote computation or operational data was used.
+
+| Attack / design weakness | Required corrective invariant |
+|---|---|
+| Model metadata or instruction embedded in a model card, provider response, or benchmark output attempts to alter policy | External content is data, not authority. Gate permission, license, artifact provenance, and trusted code separately; no arbitrary code execution or new data transmission. |
+| Multiple devices appear to have enough aggregate VRAM, or unified memory counted twice | Compare each actual device allocation plus reserve against that device; shared memory is a single joint budget. CPU-only remains useful without a GPU. |
+| Memory snapshot ages between recommendation and allocation; another process competes for RAM | Recheck at dispatch and monitor during execution; enforce reserves and stop only owned work. A preflight estimate cannot prove execution safety. Record timestamp, minimum observed headroom, contention and sampling limitations. |
+| Runtime ignores cancellation, output is partial, stale, duplicated, from the wrong run, or from a fixture | Verify run/workload/model/configuration identity against a fresh request, terminal state and complete independent evidence; confirm owned worker actually stops. A hash alone establishes integrity, not origin. Reject replay and unverified claims. |
+| Model returns correct answer with a truncated stream; hidden reasoning consumes budget; retries omitted | Every attempt and overhead contributes to the workflow limit; distinguish separately counted reasoning from reasoning already included in output. Require valid terminal state, known accounting and independent grading. Unknown mandatory measurement holds. |
+| Cherry-pick only successful or easy cases to inflate savings | Freeze held-out task inclusion, count failed and skipped cases in coverage, compare fixed/adaptive policies at the same minimum quality and coverage. Report all-attempt cost per verified success; if no successes, undefined. |
+| Low latency on a powerful machine is presented as fit on an ordinary laptop, or an advertised feature is presented as an advantage | Verify actual placement and machine class; only compare matched workload and conditions. Competitor feature parity and added value require implementation and paired tests. |
+
+### Executed synthetic reference checks
+
+A standalone JavaScript reference decision function was mechanically exercised in an isolated evaluation environment with synthetic numeric inputs. No production implementation or independent device measurements were executed. The named scenarios used explicit expected outcomes.
+
+- **34/34 named cases matched**: CPU, GPU, hybrid and unified-memory positive controls; unavailable license or permission, untrusted or unpinned artifact, stale or invalid receipt, duplicate/fixture, incorrect placement, unconfirmed cancellation; insufficient or unknown RAM/disk/VRAM, negative reserve, misleading pooled GPU capacity, unified-memory boundary; unknown/negative/inconsistent token counts, included versus separate reasoning, all-attempt retry cost, wall time, below-quality and truncation.
+- **4,096 combinations of 12 Boolean gate inputs**: license, artifact pin, trust clearance, scope, freshness, identity, completeness, independent verification, placement evidence, stop confirmation, placement match and known all-attempt accounting. Exactly one fully true combination admitted the fixed valid numeric fixture, with zero mismatches against the conjunction oracle. Exhaustive over this finite synthetic Boolean domain only; not exhaustive over system behavior, arithmetic values, concurrency, or runtime faults.
+- The synthetic unit of decision was a completed candidate evaluation, not a pre-execution permit. Production must separate admission, monitored execution, cancellation acknowledgement and final evidence validation so completion cannot be assumed at dispatch.
+
+| Gate | Verdict |
+|---|---|
+| Competitor/source documentation and requirements | PASS for documented review only |
+| Synthetically exercised reference criteria | PASS for fixture only |
+| Actual CPU/GPU/hybrid measurements and resource reservation under contention | NOT ROLLED |
+| Production runner, real cancellation, receipt authenticity, injection resistance and privacy export | NOT ROLLED |
+| Comparative token savings, quality and performance vs competitors | HOLD: paired real-model benchmarks required |
+| General deployment readiness | HOLD |
+
+Carry the adversarial cases into the implementation test suite, add real dispatch-time resource/cancellation tests and validate independent receipts before enabling automated inference. No claim of parity, certification, superiority, grant endorsement or real benchmark results follows from these checks.
