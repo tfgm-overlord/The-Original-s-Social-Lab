@@ -125,3 +125,8 @@ A standalone JavaScript reference decision function was mechanically exercised i
 | General deployment readiness | HOLD |
 
 Carry the adversarial cases into the implementation test suite, add real dispatch-time resource/cancellation tests and validate independent receipts before enabling automated inference. No claim of parity, certification, superiority, grant endorsement or real benchmark results follows from these checks.
+
+
+### Independent upstream integrity regression
+
+[MLCommons Endpoints #607 — attributed independent regression (30 Dec 2026)](ENDPOINTS-607-INDEPENDENT-REGRESSION-2026-12-30.md): real upstream report boundary, synthetic snapshots, 48/50 original vs 50/50 candidate tests. Original discovery and suggested repair credited to kimseunghyun-kr; full CLI HOLD (IPC binding denied). This is supporting evidence for fresh-run identity and failure-aware receipts, not inference performance.
