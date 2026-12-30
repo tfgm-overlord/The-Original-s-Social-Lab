@@ -14,4 +14,8 @@
 ## Implication for LABS
 A run must never inherit the appearance of success from an earlier run. Every benchmark result needs independent verification bound to the exact run identity, artifact, runner and terminal evidence. A missing or stale receipt is HOLD/FAIL, not a measured successful inference. Report prior-art attribution and failure controls alongside hardware compatibility and efficiency measurements. The fixture is explicitly separate from real CPU/GPU/hybrid inference data.
 
-No public benchmark performance claim, live system changes, compute grant, upstream acceptance or payment. Upstream contribution draft pending review/authorization. See [LABS v0.1 benchmark standard](LOCAL-AI-BENCHMARK-STANDARD-v0.1.md).
+No public benchmark performance claim, live system changes, compute grant, upstream acceptance or payment. Independent confirmation [posted on issue #607](https://github.com/mlcommons/endpoints/issues/607#issuecomment-8211069309), verified under the project contributor's account. No duplicate fix PR was opened. See [LABS v0.1 benchmark standard](LOCAL-AI-BENCHMARK-STANDARD-v0.1.md).
+
+## Upstream overlap correction (30 December, 10:57 IST)
+
+The live issue timeline disclosed [open pull request #622](https://github.com/mlcommons/endpoints/pull/622), authored by **tranphuongminh2346**, linked on December 29. PR head b7df02d4274b8470208064db41924854211c22c8. It implements the reporter's sequential stale-snapshot cleanup and includes related regression tests. The PR author's reported local results and CI/CLA status are their evidence, not ours. Our earlier API-only search did not reveal this linked PR; it is not a new fix opportunity. TOSL's observations are independent reproduction and local candidate testing, not a test of the actual PR head or a merged contribution. The public confirmation credits both the original reporter and the active PR author. No duplicate PR, formal review, CLA signing, or code release.
