@@ -1,0 +1,851 @@
+{
+  "schema": "tosl.role-registry.v1",
+  "status": "design_only",
+  "roles": [
+    {
+      "id": "engineering/frontend",
+      "team": "engineering",
+      "path": "agents/teams/engineering/frontend/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "engineering/backend",
+      "team": "engineering",
+      "path": "agents/teams/engineering/backend/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "engineering/ai-engineer",
+      "team": "engineering",
+      "path": "agents/teams/engineering/ai-engineer/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "engineering/prompt-engineer",
+      "team": "engineering",
+      "path": "agents/teams/engineering/prompt-engineer/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "engineering/rag-pipelines",
+      "team": "engineering",
+      "path": "agents/teams/engineering/rag-pipelines/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "engineering/prototyping",
+      "team": "engineering",
+      "path": "agents/teams/engineering/prototyping/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "engineering/code-reviewer",
+      "team": "engineering",
+      "path": "agents/teams/engineering/code-reviewer/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "engineering/mobile-apps",
+      "team": "engineering",
+      "path": "agents/teams/engineering/mobile-apps/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "engineering/devops",
+      "team": "engineering",
+      "path": "agents/teams/engineering/devops/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "engineering/agent-systems",
+      "team": "engineering",
+      "path": "agents/teams/engineering/agent-systems/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "marketing/social-strategy",
+      "team": "marketing",
+      "path": "agents/teams/marketing/social-strategy/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "marketing/content-creator",
+      "team": "marketing",
+      "path": "agents/teams/marketing/content-creator/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "marketing/instagram",
+      "team": "marketing",
+      "path": "agents/teams/marketing/instagram/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "marketing/tiktok",
+      "team": "marketing",
+      "path": "agents/teams/marketing/tiktok/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "marketing/linkedin",
+      "team": "marketing",
+      "path": "agents/teams/marketing/linkedin/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "marketing/seo",
+      "team": "marketing",
+      "path": "agents/teams/marketing/seo/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "marketing/email",
+      "team": "marketing",
+      "path": "agents/teams/marketing/email/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "marketing/growth-hacker",
+      "team": "marketing",
+      "path": "agents/teams/marketing/growth-hacker/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "marketing/viral-carousels",
+      "team": "marketing",
+      "path": "agents/teams/marketing/viral-carousels/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "marketing/publishing",
+      "team": "marketing",
+      "path": "agents/teams/marketing/publishing/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "sales/sales-coach",
+      "team": "sales",
+      "path": "agents/teams/sales/sales-coach/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "sales/discovery-calls",
+      "team": "sales",
+      "path": "agents/teams/sales/discovery-calls/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "sales/outbound",
+      "team": "sales",
+      "path": "agents/teams/sales/outbound/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "sales/offers-leads",
+      "team": "sales",
+      "path": "agents/teams/sales/offers-leads/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "sales/proposals",
+      "team": "sales",
+      "path": "agents/teams/sales/proposals/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "sales/deal-closing",
+      "team": "sales",
+      "path": "agents/teams/sales/deal-closing/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "sales/pipeline",
+      "team": "sales",
+      "path": "agents/teams/sales/pipeline/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "sales/key-accounts",
+      "team": "sales",
+      "path": "agents/teams/sales/key-accounts/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "sales/sales-engineer",
+      "team": "sales",
+      "path": "agents/teams/sales/sales-engineer/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "advertising/account-auditor",
+      "team": "advertising",
+      "path": "agents/teams/advertising/account-auditor/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "advertising/ad-creative",
+      "team": "advertising",
+      "path": "agents/teams/advertising/ad-creative/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "advertising/paid-social",
+      "team": "advertising",
+      "path": "agents/teams/advertising/paid-social/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "advertising/google-ads",
+      "team": "advertising",
+      "path": "agents/teams/advertising/google-ads/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "advertising/programmatic",
+      "team": "advertising",
+      "path": "agents/teams/advertising/programmatic/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "advertising/search-spend",
+      "team": "advertising",
+      "path": "agents/teams/advertising/search-spend/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "advertising/tracking-measurement",
+      "team": "advertising",
+      "path": "agents/teams/advertising/tracking-measurement/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "design/brand-guardian",
+      "team": "design",
+      "path": "agents/teams/design/brand-guardian/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "design/ui-designer",
+      "team": "design",
+      "path": "agents/teams/design/ui-designer/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "design/ux-architect",
+      "team": "design",
+      "path": "agents/teams/design/ux-architect/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "design/ux-research",
+      "team": "design",
+      "path": "agents/teams/design/ux-research/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "design/image-prompts",
+      "team": "design",
+      "path": "agents/teams/design/image-prompts/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "design/storytelling",
+      "team": "design",
+      "path": "agents/teams/design/storytelling/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "design/final-ui-review",
+      "team": "design",
+      "path": "agents/teams/design/final-ui-review/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "design/design-polish",
+      "team": "design",
+      "path": "agents/teams/design/design-polish/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "design/user-journey",
+      "team": "design",
+      "path": "agents/teams/design/user-journey/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "product/product-manager",
+      "team": "product",
+      "path": "agents/teams/product/product-manager/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "product/sprint-priorities",
+      "team": "product",
+      "path": "agents/teams/product/sprint-priorities/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "product/trends",
+      "team": "product",
+      "path": "agents/teams/product/trends/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "product/user-feedback",
+      "team": "product",
+      "path": "agents/teams/product/user-feedback/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "product/behavioral-nudges",
+      "team": "product",
+      "path": "agents/teams/product/behavioral-nudges/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "product/dev-experience",
+      "team": "product",
+      "path": "agents/teams/product/dev-experience/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "projects/senior-pm",
+      "team": "projects",
+      "path": "agents/teams/projects/senior-pm/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "projects/project-tracking",
+      "team": "projects",
+      "path": "agents/teams/projects/project-tracking/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "projects/meeting-notes",
+      "team": "projects",
+      "path": "agents/teams/projects/meeting-notes/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "projects/ab-experiments",
+      "team": "projects",
+      "path": "agents/teams/projects/ab-experiments/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "projects/operations",
+      "team": "projects",
+      "path": "agents/teams/projects/operations/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "projects/producer",
+      "team": "projects",
+      "path": "agents/teams/projects/producer/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "projects/jira-workflows",
+      "team": "projects",
+      "path": "agents/teams/projects/jira-workflows/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "support/customer-support",
+      "team": "support",
+      "path": "agents/teams/support/customer-support/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "support/reports-metrics",
+      "team": "support",
+      "path": "agents/teams/support/reports-metrics/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "support/executive-summary",
+      "team": "support",
+      "path": "agents/teams/support/executive-summary/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "support/expense-control",
+      "team": "support",
+      "path": "agents/teams/support/expense-control/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "support/legal-review",
+      "team": "support",
+      "path": "agents/teams/support/legal-review/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    },
+    {
+      "id": "support/servers",
+      "team": "support",
+      "path": "agents/teams/support/servers/ROLE.md",
+      "state": "defined_not_running",
+      "permissions": {
+        "network": false,
+        "external_send": false,
+        "host_write": false,
+        "spend": false,
+        "execute_tools": false
+      }
+    }
+  ],
+  "pilot": {
+    "id": "ae01",
+    "model": "HuggingFaceSwarms/SmolSwarm-9B",
+    "shared_model": true,
+    "active_role_ids": [
+      "engineering/ai-engineer",
+      "engineering/agent-systems",
+      "projects/ab-experiments",
+      "engineering/code-reviewer"
+    ],
+    "max_active_roles": 4,
+    "execution": "not_implemented"
+  }
+}

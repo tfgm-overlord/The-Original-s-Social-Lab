@@ -1,0 +1,64 @@
+{
+  "status": "exploratory_calibration_not_general_efficacy",
+  "date": "2026-12-27",
+  "model": "HuggingFaceSwarms/SmolSwarm-9B",
+  "revision": "55ca9d12254c77e106da4db89efb69212258b451",
+  "device": "Tesla T4 x2",
+  "dtype": "float16",
+  "provenance": "Executed Kaggle notebook console output; B03/B04 full per-agent JSON unavailable; aggregates reconstructed.",
+  "B02": {
+    "answer": 31,
+    "expected": 23,
+    "execution": "pass",
+    "correctness": "fail",
+    "generation_seconds": 4.188799683000013
+  },
+  "B03": {
+    "problem": "positive multiples of 7 below 150 not divisible by 3",
+    "maximum_generated_tokens_per_arm": 256,
+    "solo": {
+      "correct": 0,
+      "n": 1,
+      "tokens": 256,
+      "seconds": 20.77
+    },
+    "independent": {
+      "correct": 0,
+      "n": 4,
+      "tokens": 256,
+      "seconds": 20.77
+    },
+    "sequential_communicating": {
+      "correct": 0,
+      "n": 4,
+      "tokens": 256,
+      "seconds": 22.07
+    },
+    "disposition": "all truncated before explicit final; solo intermediate calculation correct"
+  },
+  "B04": {
+    "same_calibration_problem": true,
+    "maximum_generated_tokens_per_arm": 2048,
+    "expected": 14,
+    "solo": {
+      "correct": 1,
+      "n": 1,
+      "tokens": 280,
+      "seconds": 22.72
+    },
+    "independent": {
+      "correct": 4,
+      "n": 4,
+      "tokens": 1077,
+      "seconds": 86.77
+    },
+    "sequential_communicating": {
+      "correct": 4,
+      "n": 4,
+      "tokens": 1368,
+      "seconds": 112.65
+    },
+    "disposition": "all correct; no accuracy benefit for team on this task; actual token use differs"
+  },
+  "TPU": "not run"
+}

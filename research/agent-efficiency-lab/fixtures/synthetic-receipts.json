@@ -1,0 +1,114 @@
+{
+  "schema": "tosl.integer-receipts.v1",
+  "provenance": "synthetic fixture; not model output",
+  "runs": [
+    {
+      "task_id": "toy-01",
+      "trial": 0,
+      "arm": "solo",
+      "agent": 1,
+      "cap": 64,
+      "tokens": 8,
+      "input_tokens": 16,
+      "seconds": 0.5,
+      "answer": "FINAL: 14",
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "toy-01",
+      "trial": 0,
+      "arm": "independent",
+      "agent": 1,
+      "cap": 16,
+      "tokens": 8,
+      "input_tokens": 16,
+      "seconds": 0.5,
+      "answer": "FINAL: 14",
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "toy-01",
+      "trial": 0,
+      "arm": "independent",
+      "agent": 2,
+      "cap": 16,
+      "tokens": 8,
+      "input_tokens": 16,
+      "seconds": 0.5,
+      "answer": "FINAL: 14",
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "toy-01",
+      "trial": 0,
+      "arm": "independent",
+      "agent": 3,
+      "cap": 16,
+      "tokens": 8,
+      "input_tokens": 16,
+      "seconds": 0.5,
+      "answer": "FINAL: 14",
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "toy-01",
+      "trial": 0,
+      "arm": "independent",
+      "agent": 4,
+      "cap": 16,
+      "tokens": 8,
+      "input_tokens": 16,
+      "seconds": 0.5,
+      "answer": "FINAL: 14",
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "toy-01",
+      "trial": 0,
+      "arm": "sequential_communicating",
+      "agent": 1,
+      "cap": 16,
+      "tokens": 8,
+      "input_tokens": 16,
+      "seconds": 0.5,
+      "answer": "FINAL: 14",
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "toy-01",
+      "trial": 0,
+      "arm": "sequential_communicating",
+      "agent": 2,
+      "cap": 16,
+      "tokens": 8,
+      "input_tokens": 16,
+      "seconds": 0.5,
+      "answer": "FINAL: 14",
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "toy-01",
+      "trial": 0,
+      "arm": "sequential_communicating",
+      "agent": 3,
+      "cap": 16,
+      "tokens": 8,
+      "input_tokens": 16,
+      "seconds": 0.5,
+      "answer": "FINAL: 31",
+      "finish_reason": "stop"
+    },
+    {
+      "task_id": "toy-01",
+      "trial": 0,
+      "arm": "sequential_communicating",
+      "agent": 4,
+      "cap": 16,
+      "tokens": 8,
+      "input_tokens": 16,
+      "seconds": 0.5,
+      "answer": "FINAL: 31",
+      "finish_reason": "stop"
+    }
+  ]
+}

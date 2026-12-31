@@ -1,0 +1,27 @@
+{
+  "schema": "tosl.zero-gpu-preflight.v1",
+  "date": "2026-12-27",
+  "provenance": "Observed directly in the public HF Space Accelerator preflight panel after one button-triggered GPU job; recorded from returned JSON, not a model output.",
+  "space": "https://huggingface.co/spaces/thefeelgoodmachine/tosl-agent-efficiency-lab",
+  "space_commit": "9d860ac75ccc4cfe44020bddb67c881626215dd1",
+  "canonical_commit": "0cb77b4cf9cc38b658ac90cf5ba77b253212a77f",
+  "status": "PASS",
+  "device": "cuda:0",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 2g.48gb",
+  "visible_vram_MiB": 48512,
+  "cuda_capability": [
+    12,
+    0
+  ],
+  "bf16_supported": true,
+  "matrix": [
+    512,
+    512
+  ],
+  "dtype": "float32",
+  "warm_iterations": 5,
+  "mean_matmul_ms": 0.0464,
+  "cpu_reference_exact_match": true,
+  "inference_performed": false,
+  "limitation": "Microbenchmark only; excludes allocation queue and model inference."
+}

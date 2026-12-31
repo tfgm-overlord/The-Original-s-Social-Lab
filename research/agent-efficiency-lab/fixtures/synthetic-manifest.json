@@ -1,0 +1,13 @@
+{
+  "schema": "tosl.integer-manifest.v1",
+  "trials": [
+    0
+  ],
+  "max_output_tokens_per_arm": 64,
+  "tasks": [
+    {
+      "task_id": "toy-01",
+      "expected": 14
+    }
+  ]
+}

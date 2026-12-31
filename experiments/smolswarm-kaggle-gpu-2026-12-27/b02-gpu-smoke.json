@@ -1,0 +1,22 @@
+{
+  "benchmark": "B02-GPU-smoke",
+  "model": "HuggingFaceSwarms/SmolSwarm-9B",
+  "revision": "55ca9d12254c77e106da4db89efb69212258b451",
+  "dtype": "float16",
+  "devices": [
+    "cuda:0",
+    "cuda:1"
+  ],
+  "load_seconds": 159.375718168,
+  "generation_seconds": 4.188799683000013,
+  "generated_tokens": 3,
+  "tokens_per_second": 0.7161956233369946,
+  "peak_allocated_GiB": {
+    "0": 9.243,
+    "1": 8.392
+  },
+  "prompt": "A box contains 12 red balls and 18 blue balls. You remove 7 balls. How many remain? Reply with only the integer.",
+  "answer": "31",
+  "expected": "23",
+  "passed": false
+}

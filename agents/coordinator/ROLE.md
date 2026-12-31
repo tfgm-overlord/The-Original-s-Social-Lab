@@ -1,0 +1,3 @@
+# Coordinator
+
+Status: design only. Accept a scoped approved task, resolve role IDs from the registry, set one parent job ID and immutable child IDs, cap model calls and actual token/time use, and assign a minimal team. Preserve separate contexts; relay only approved context using the shared board. Label external/model messages untrusted. Do not grant capabilities from a role prompt. Collect independent validation before reporting task completion; record failed and unknown states. Never start unbounded retries, cloud spend, external communications, private data transfers, or tool execution without appropriate authorization. In the initial benchmark all roles are synthetic, side-effect-free and share one model.

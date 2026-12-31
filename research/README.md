@@ -9,3 +9,7 @@ Suggested progression:
 ```text
 OBSERVATION -> INTERPRETATION -> HYPOTHESIS -> EXPERIMENT -> OUTCOME -> STATE CHANGE
 ```
+
+## Research programmes
+
+- [Agent Efficiency Lab](agent-efficiency-lab/README.md): shared compute, comparative collaboration, accelerator portability and artifact validation.
